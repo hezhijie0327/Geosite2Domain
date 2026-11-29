@@ -590,6 +590,7 @@ domain:skylanders.com
 domain:sledgehammergames.com
 domain:snk-corp.co.jp
 domain:snk-corp.info
+domain:snkesports.com
 domain:snkplaymore.info
 domain:solidstate.com
 domain:sonyentertainmentnetwork.com

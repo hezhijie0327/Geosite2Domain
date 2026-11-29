@@ -1342,6 +1342,7 @@ domain:smotreshka.tv
 domain:sndcdn.com
 domain:snk-corp.co.jp
 domain:snk-corp.info
+domain:snkesports.com
 domain:snkplaymore.info
 domain:snmc.io
 domain:snowmiku.com
