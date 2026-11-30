@@ -11,6 +11,9 @@ domain:building.fun
 domain:butterfly-static.cn
 domain:butterflyai.cn
 domain:chatglm.cn
+domain:chatterfly.cn
+domain:chatterfly.tencent.com
+domain:chatterflycdn.com
 domain:clawhub-mirror.com
 domain:codebuddy.cn
 domain:coze-dns-01.com
@@ -110,6 +113,7 @@ domain:trae.cn
 domain:trae.com.cn
 domain:trae.guru
 domain:workbuddy.cn
+domain:workbuddy.host
 domain:xiaoaiassist.com
 domain:xiaohuanxiong.com
 domain:xiaomimimo.com

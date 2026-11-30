@@ -60,8 +60,6 @@ domain:123860.com
 domain:123912.com
 domain:123952.com
 domain:123957.com
-domain:123juzi.com
-domain:123juzi.net
 domain:123pan.cn
 domain:123pan.com
 domain:123panpay.com
@@ -1733,6 +1731,8 @@ domain:chatdrama.net
 domain:chatglm.cn
 domain:chatqidian.cn
 domain:chatqidian.net
+domain:chatterfly.cn
+domain:chatterflycdn.com
 domain:chattext.cn
 domain:chatwrite.net
 domain:chatxiaoxiang.com
@@ -3238,6 +3238,7 @@ domain:gitcode.net
 domain:gitdrone.cn
 domain:gitee.com
 domain:gitee.io
+domain:giteeusercontent.com
 domain:gitv.cn
 domain:gitv.tv
 domain:gjgbdszt.cn
@@ -7589,6 +7590,7 @@ domain:wooyun.org
 domain:woozooo.com
 domain:woread.com.cn
 domain:workbuddy.cn
+domain:workbuddy.host
 domain:workercn.cn
 domain:worktile.com
 domain:worldofship.cn

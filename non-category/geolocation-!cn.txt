@@ -1276,6 +1276,7 @@ domain:alibabacloud.com.my:@!cn
 domain:alibabacloud.com.sg:@!cn
 domain:alibabacloud.com.tw:@!cn
 domain:alibabacloud.com:@!cn
+domain:alibabacloudsso.com:@!cn
 domain:alicloud.com:@!cn
 domain:alienware.ae
 domain:alienware.at

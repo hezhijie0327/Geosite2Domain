@@ -55,6 +55,7 @@ domain:alibabacloud.com.my:@!cn
 domain:alibabacloud.com.sg:@!cn
 domain:alibabacloud.com.tw:@!cn
 domain:alibabacloud.com:@!cn
+domain:alibabacloudsso.com:@!cn
 domain:alibabacorp.com
 domain:alibabadesign.com
 domain:alibabadns.com

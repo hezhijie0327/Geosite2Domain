@@ -50,6 +50,7 @@ domain:gitcode.com
 domain:gitcode.net
 domain:gitee.com
 domain:gitee.io
+domain:giteeusercontent.com
 domain:gneec.com
 domain:gneec.com.cn
 domain:gneec3.com
