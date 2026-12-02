@@ -538,6 +538,7 @@ domain:apple-store.cn:@cn
 domain:apple-store.net
 domain:apple-store.wang
 domain:apple-studies.com
+domain:apple-support.akadns.net
 domain:apple-usa.net
 domain:apple-watch.com.ru
 domain:apple.ae
@@ -561,6 +562,7 @@ domain:apple.co.th
 domain:apple.co.uk
 domain:apple.com
 domain:apple.com.af
+domain:apple.com.akadns.net
 domain:apple.com.au
 domain:apple.com.bo
 domain:apple.com.br
@@ -568,6 +570,7 @@ domain:apple.com.cn:@cn
 domain:apple.com.co
 domain:apple.com.de
 domain:apple.com.do
+domain:apple.com.edgekey.net
 domain:apple.com.gr
 domain:apple.com.gy
 domain:apple.com.jm
@@ -1861,6 +1864,7 @@ domain:ccpsx.com
 domain:cdkworkshop.com
 domain:cdmatech.com
 domain:cdn-apple.com
+domain:cdn-apple.com.akadns.net
 domain:cdn-vk.net
 domain:cdn-vk.ru
 domain:cdninstagram.com
@@ -3947,7 +3951,9 @@ domain:icloud-isupport.com
 domain:icloud-sandbox.com
 domain:icloud.ch
 domain:icloud.com
+domain:icloud.com.akadns.net
 domain:icloud.com.cn:@cn
+domain:icloud.com.edgekey.net
 domain:icloud.de
 domain:icloud.ee
 domain:icloud.fi
@@ -4762,6 +4768,7 @@ domain:lovebeatsdr.com
 domain:lovemarca.com
 domain:lovina.app
 domain:lrfdsoftware.com
+domain:ls-apple.com.akadns.net
 domain:luckysrv.de
 domain:lunchwithpype.com
 domain:lvcampaign.com:@cn
@@ -5657,6 +5664,7 @@ domain:oraclefoundation.org
 domain:oracleimg.com
 domain:oracleinfinity.io
 domain:orbitera.com
+domain:origin-apple.com.akadns.net
 domain:orithegame.com
 domain:orthopaedic-cadcam.com
 domain:orthotics-cadcam.com
@@ -5833,6 +5841,7 @@ domain:pub.dev
 domain:publicsuffix.org
 domain:publishproxy.com
 domain:pullstring.net
+domain:push-apple.com.akadns.net
 domain:pushgrow.io
 domain:pv-cdn.net
 domain:pwabuilder.com
@@ -7355,6 +7364,7 @@ domain:yastatic.net
 domain:yb-payment.ru
 domain:yccdn.ru
 domain:yclients.com
+domain:yclients.ru
 domain:ydb.tech
 domain:yho.com
 domain:yimg.com
@@ -7661,7 +7671,6 @@ full:app-measurement.com:@cn
 full:app-site-association.cdn-apple.com:@cn
 full:appldnld.apple.com:@cn
 full:appldnld.g.aaplimg.com:@cn
-full:apple.com.akadns.net
 full:appleid.cdn-apple.com:@cn
 full:apps.mzstatic.com:@cn
 full:apps5.oingo.com:@cn
@@ -7743,7 +7752,6 @@ full:cn.windowssearch.com:@cn
 full:collaborate.download.prss.microsoft.com:@cn
 full:collaborateppe.download.prss.microsoft.com:@cn
 full:communities.apple.com:@cn
-full:configuration-lb.ls-apple.com.akadns.net
 full:configuration.apple.com.akadns.net:@cn
 full:configuration.apple.com:@cn
 full:configuration.ls.apple.com:@cn
@@ -8042,7 +8050,6 @@ full:prod-databe.floonet.goog:@cn
 full:prod-support.apple-support.akadns.net:@cn
 full:prod.databe.floonet.goog:@cn
 full:publicassets.cdn-apple.com:@cn
-full:push-apple.com.akadns.net
 full:qiao-cn.com:@cn
 full:qpx.googleflights.net:@cn
 full:r0.mail.ru:@ads
@@ -8205,7 +8212,6 @@ full:weather-map2.apple.com:@cn
 full:weatherkit.apple.com:@cn
 full:whiteline.mail.ru:@ads
 full:windbg.download.prss.microsoft.com:@cn
-full:www-cdn.icloud.com.akadns.net
 full:www-google-analytics.l.google.com:@cn
 full:www-googletagmanager.l.google.com:@cn
 full:www.apple.com.edgekey.net.globalredir.akadns.net:@cn

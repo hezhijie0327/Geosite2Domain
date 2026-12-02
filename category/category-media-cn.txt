@@ -57,6 +57,7 @@ domain:ccreports.com.cn
 domain:cctime.com
 domain:cctv.cn
 domain:cctv.com
+domain:cctv.com.cn
 domain:cctv4g.com
 domain:cctvlib.cn
 domain:cctvlib.com.cn
@@ -96,6 +97,7 @@ domain:cih-index.com
 domain:citv.net.cn
 domain:ckxx.net
 domain:cls.cn
+domain:cmgadx.com
 domain:cneo.com.cn
 domain:cnfol.com
 domain:cnfolimg.com
@@ -440,6 +442,7 @@ domain:ynet.cn
 domain:ynet.com
 domain:ynet.com.cn
 domain:youth.cn
+domain:yspapp.cn
 domain:yundzh.com
 domain:yunnan.cn
 domain:yzwb.net

@@ -1,6 +1,7 @@
 domain:ad.cctv.com:@ads
 domain:cctv.cn
 domain:cctv.com
+domain:cctv.com.cn
 domain:cctv4g.com
 domain:cctvlib.cn
 domain:cctvlib.com.cn
@@ -13,6 +14,7 @@ domain:chinaepg.cn
 domain:chinalive.com
 domain:chinaott.com
 domain:citv.net.cn
+domain:cmgadx.com
 domain:cnms.net.cn
 domain:cntv.cn
 domain:cntv.com.cn
@@ -38,6 +40,7 @@ domain:xn--fiq53l90et9fpncc7joo6apn8a.cn
 domain:xn--kprv4ewxfr9cpxcc7joo6apn8a.cn
 domain:xn--kprv4ewxfr9cpxcc7joo6apn8a.xn--fiqs8s
 domain:yangshipin.cn
+domain:yspapp.cn
 domain:zggbdszt.cn
 domain:zggbdszt.com.cn
 domain:zggbdszt.net.cn

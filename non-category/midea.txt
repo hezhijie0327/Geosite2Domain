@@ -1,5 +1,8 @@
+domain:hualingdq.com.cn
 domain:irsnp.com
+domain:littleswan.com
 domain:mdcdn.cn
+domain:meizgd.com
 domain:midea.cn
 domain:midea.com
 domain:midea.com.cn

@@ -8,6 +8,7 @@ domain:360.com
 domain:360.net
 domain:360chou.com
 domain:360daikuan.com
+domain:360dlcdn.com
 domain:360huzhubao.com
 domain:360jie.com
 domain:360jinrong.net
@@ -20,6 +21,7 @@ domain:360qhcdn.com
 domain:360safe.com
 domain:360scdn.com
 domain:360shouji.com
+domain:360shuke.com
 domain:360sjyh.cn
 domain:360so.com
 domain:360sou.cn
@@ -38,6 +40,7 @@ domain:appjiagu.com
 domain:baomitu.com
 domain:beifangsl.cn
 domain:c.sayhi.360.cn:@ads
+domain:dhrest.com
 domain:dhsvc.cn
 domain:fenxi.360.cn:@ads
 domain:fenxi.com:@ads
@@ -71,6 +74,8 @@ domain:qhres.com
 domain:qhres2.com
 domain:qhstatic.com
 domain:qhupdate.com:@ads
+domain:qifu.com
+domain:qifu.tech
 domain:qihoo.com
 domain:qihoo.net
 domain:qihuapi.cn

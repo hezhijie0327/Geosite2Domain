@@ -17,3 +17,4 @@ domain:postoa.com.cn
 domain:psbc.com
 domain:ule.com
 domain:ulecdn.com
+domain:youcash.com

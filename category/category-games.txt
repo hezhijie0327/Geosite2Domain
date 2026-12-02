@@ -1,4 +1,5 @@
 domain:100classicbooks.com
+domain:123u.com
 domain:17173.com
 domain:17173cdn.com
 domain:17roco.com
@@ -54,6 +55,7 @@ domain:66rpg.com
 domain:71acg.com
 domain:71acg.net
 domain:7k7k.com
+domain:7road.com
 domain:9game.cn
 domain:9xgame.com
 domain:abdf002.com
@@ -369,6 +371,7 @@ domain:honkaistarrail.com
 domain:hoyo.link
 domain:hoyolab.com
 domain:hoyoverse.com
+domain:huanle.com
 domain:humancoexperience.com
 domain:humblebundle.com
 domain:hutpromos.com
@@ -395,6 +398,7 @@ domain:jiaoyimao.com
 domain:joinsquad.com
 domain:joyjoy.net
 domain:juequling.com
+domain:juwan.com
 domain:kgisystems.com
 domain:king.com
 domain:kirbysepicyarn.com
@@ -414,6 +418,7 @@ domain:konamiopen.jp
 domain:konamisportsclub.jp
 domain:konamistyle.jp
 domain:kraftonde.com
+domain:ku25.com
 domain:kurobbs.com
 domain:kurogame.com
 domain:kurogame.xyz
@@ -441,6 +446,7 @@ domain:ledu.com
 domain:legendofzelda.cn:@cn
 domain:legendofzelda.com.cn:@cn
 domain:leyuansu.com
+domain:lezi.com
 domain:limbuscompany.global
 domain:limbuscompanyapi.com
 domain:limbuscompanycdn.org
@@ -458,6 +464,7 @@ domain:lolstatic.com
 domain:lolusercontent.com
 domain:longtugame.com
 domain:lordofultima.com
+domain:lovengame.com
 domain:loverslab.com
 domain:lowiro.com
 domain:lpl.com.cn:@cn
@@ -771,7 +778,9 @@ domain:rsg.ms
 domain:rsg.sc
 domain:rstatic.net
 domain:ruinedking.com
+domain:ruyi.cn
 domain:s.team
+domain:sanguosha.cn
 domain:sanguosha.com
 domain:sccreator.cn
 domain:sccreators.cn
@@ -963,6 +972,7 @@ domain:vrzwk.com
 domain:vrzwk.net
 domain:vrzwk.top
 domain:wahlap.net
+domain:wan.com
 domain:wanmei.com
 domain:wanwan4399.com
 domain:wargaming.com
@@ -1055,6 +1065,7 @@ domain:ylands.com
 domain:ynoproject.net
 domain:yo-star.com
 domain:yogify.com
+domain:yokagames.com
 domain:yokaverse.com
 domain:yoshisnewisland.com
 domain:yostar-pictures.co.jp
@@ -1078,6 +1089,8 @@ domain:zenlesszonezero.com
 domain:zhuoyou.com
 domain:zhuoyuegame.com
 domain:zjshulong.com
+domain:zt-g.com
+domain:ztgame.com
 domain:zx.com
 domain:zynga.com
 domain:zyngaplayersupport.com

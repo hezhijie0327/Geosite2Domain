@@ -8,7 +8,9 @@ domain:icloud-isupport.com
 domain:icloud-sandbox.com
 domain:icloud.ch
 domain:icloud.com
+domain:icloud.com.akadns.net
 domain:icloud.com.cn:@cn
+domain:icloud.com.edgekey.net
 domain:icloud.de
 domain:icloud.ee
 domain:icloud.fi
@@ -49,4 +51,3 @@ domain:me.com
 domain:myicloud.net
 domain:mylcloud.net
 domain:wwwicloud.com
-full:www-cdn.icloud.com.akadns.net

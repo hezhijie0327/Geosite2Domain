@@ -3,6 +3,8 @@ domain:17zuoye.cn
 domain:17zuoye.com
 domain:17zuoye.net
 domain:21cnjy.com
+domain:53inside.com
+domain:53zaixian.com
 domain:91yunxiao.com
 domain:aiyunxiao.com
 domain:aoshu.com
@@ -13,6 +15,8 @@ domain:baicizhan.org
 domain:banmaaike.com
 domain:banxiaoer.com
 domain:banxiaoer.net
+domain:baoxuexi.cn
+domain:baoxuexiedu.com
 domain:baydn.com
 domain:bczcdn.com
 domain:bczeducation.cn
@@ -46,6 +50,7 @@ domain:dgjy.net
 domain:dict.cn
 domain:diyifanwen.com
 domain:duifene.com
+domain:dxsbb.com
 domain:edu.cn
 domain:eduei.com
 domain:eduu.com
@@ -73,6 +78,7 @@ domain:gfbzb.net
 domain:gk100.com
 domain:guojibk.com
 domain:gzasc.com
+domain:hanyuguoxue.com
 domain:haofenshu.com
 domain:hep.com.cn
 domain:hjapi.com
@@ -94,6 +100,7 @@ domain:jyeoo.net
 domain:jzagile.com
 domain:keboyunxiao.com
 domain:ketangpai.com
+domain:kmf.com
 domain:koocdn.com
 domain:koolearn.com
 domain:koopass.com
@@ -102,6 +109,7 @@ domain:liulishuo.com
 domain:llsapp.com
 domain:llscdn.com
 domain:llsserver.com
+domain:lxzwedu.com
 domain:magedu.com
 domain:maimemo.com
 domain:maimemostatus.com
@@ -110,6 +118,7 @@ domain:mddclass.com
 domain:modex.com.cn
 domain:mojidict.com
 domain:mooc.cn
+domain:muchong.com
 domain:mypep.cn
 domain:nattest-china.com
 domain:ncss.cn
@@ -140,7 +149,9 @@ domain:shanbay.com
 domain:shareintelli.com
 domain:sksight.com
 domain:smartedu.cn
+domain:sparke.cn
 domain:speiyou.com
+domain:stzy.com
 domain:sydw8.com
 domain:syh.zybang.com:@ads
 domain:szu.app
@@ -160,6 +171,7 @@ domain:xiguacity.cn
 domain:xir.cn
 domain:xiyouyingyu.com
 domain:xkw.com
+domain:xmcimg.com
 domain:xueersi.com
 domain:xuetangx.com
 domain:ybccode.com

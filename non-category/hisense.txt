@@ -4,3 +4,5 @@ domain:hisensehitachi.com
 domain:hisensekf.com
 domain:hismarttv.com
 domain:juhaokan.org
+domain:ronshen.com.cn
+domain:vidda.tv

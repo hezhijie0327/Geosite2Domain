@@ -8,6 +8,7 @@ domain:chinamobiledevice.com
 domain:chinamobileltd.com
 domain:cmcc-cs.cn
 domain:cmdcxls.com
+domain:cmecloud.cn
 domain:cmft.com.cn
 domain:cmicapm.com
 domain:cmicrwx.cn
@@ -18,6 +19,7 @@ domain:cmread.com
 domain:cmvideo.cn
 domain:cxzx10086.cn
 domain:cytxl.com.cn
+domain:ecpan.cn
 domain:fetion-portal.com
 domain:fetionpic.com
 domain:fxltsbl.com

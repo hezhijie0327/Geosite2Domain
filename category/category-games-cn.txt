@@ -1,3 +1,4 @@
+domain:123u.com
 domain:17173.com
 domain:17173cdn.com
 domain:17roco.com
@@ -45,6 +46,7 @@ domain:66rpg.com
 domain:71acg.com
 domain:71acg.net
 domain:7k7k.com
+domain:7road.com
 domain:9game.cn
 domain:9xgame.com
 domain:abdf002.com
@@ -119,6 +121,7 @@ domain:heroesports.com
 domain:herogame.com
 domain:hgto.cc
 domain:hkgcloudcs.com
+domain:huanle.com
 domain:hycdn.cn
 domain:hycdn.com
 domain:hypergryph.cn
@@ -133,6 +136,8 @@ domain:img4399.com
 domain:jiaoyimao.cn
 domain:jiaoyimao.com
 domain:juequling.com
+domain:juwan.com
+domain:ku25.com
 domain:kurobbs.com
 domain:kurogame.com
 domain:kurogame.xyz
@@ -143,9 +148,11 @@ domain:langrenclub.com
 domain:laohu.com
 domain:ledu.com
 domain:leyuansu.com
+domain:lezi.com
 domain:lingxigames.com
 domain:log-upload.mihoyo.com:@ads,@telemetry
 domain:longtugame.com
+domain:lovengame.com
 domain:ludosuperstar.cn
 domain:ludoworld.net
 domain:mahjongai.net
@@ -199,6 +206,8 @@ domain:roblox.cn
 domain:roblox.qq.com
 domain:robloxdev.cn
 domain:roco.qq.com
+domain:ruyi.cn
+domain:sanguosha.cn
 domain:sanguosha.com
 domain:sccreator.cn
 domain:sccreators.cn
@@ -249,6 +258,7 @@ domain:vrzwk.com
 domain:vrzwk.net
 domain:vrzwk.top
 domain:wahlap.net
+domain:wan.com
 domain:wanmei.com
 domain:wanwan4399.com
 domain:wcbygame.com
@@ -279,6 +289,7 @@ domain:yeyoucdn.com
 domain:ygduoyi.com
 domain:yingxiong.com
 domain:yjwujian.cn
+domain:yokagames.com
 domain:yokaverse.com
 domain:youba.com
 domain:yuanshen.com
@@ -294,6 +305,8 @@ domain:zcjbgame.com
 domain:zhuoyou.com
 domain:zhuoyuegame.com
 domain:zjshulong.com
+domain:zt-g.com
+domain:ztgame.com
 domain:zx.com
 full:end-api.shallow.ink
 full:end.shallow.ink

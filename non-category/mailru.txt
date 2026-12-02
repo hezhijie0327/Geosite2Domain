@@ -248,6 +248,7 @@ domain:xn--80asgb.xn--p1ai
 domain:xn--e1aigb.xn--p1ai
 domain:yaklass.ru
 domain:yclients.com
+domain:yclients.ru
 domain:youla.io
 domain:youla.ru
 full:1l-hit.mail.ru:@ads

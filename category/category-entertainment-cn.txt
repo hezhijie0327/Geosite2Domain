@@ -1,4 +1,5 @@
 domain:11222.cn
+domain:123u.com
 domain:13a.com
 domain:17173.com
 domain:17173cdn.com
@@ -61,6 +62,7 @@ domain:71acg.com
 domain:71acg.net
 domain:71edge.com
 domain:7k7k.com
+domain:7road.com
 domain:91q.com
 domain:97ting.com
 domain:9game.cn
@@ -209,6 +211,7 @@ domain:chattext.cn
 domain:chatwrite.net
 domain:chatxiaoxiang.com
 domain:chatyuewen.cn
+domain:chinahpsy.com
 domain:chuapp.com
 domain:chunithm.wahlap.com
 domain:cibn.cc
@@ -373,6 +376,7 @@ domain:gamemei.com
 domain:gameres.com
 domain:gamersky.com
 domain:gamewower.com
+domain:gaoshouyou.com
 domain:gcloudcs.com
 domain:gcloudcstest.com
 domain:gcloudcstestonly.com
@@ -421,6 +425,7 @@ domain:hongshu.com
 domain:hongxiu.com
 domain:hotread.com
 domain:huajiao.com
+domain:huanle.com
 domain:huasheng.cn
 domain:hunaniptv.com
 domain:hunantv.com
@@ -493,6 +498,8 @@ domain:jiaoyimao.com
 domain:jiuyue919.com
 domain:jjwxc.net
 domain:juequling.com
+domain:juwan.com
+domain:juxia.com
 domain:jvcsmart.cn
 domain:jvcsmart.com.cn
 domain:kajicam.com
@@ -508,6 +515,7 @@ domain:ksapisrv.com
 domain:kskwai.com
 domain:kspkg.com
 domain:ktv.com
+domain:ku25.com
 domain:ku6.com
 domain:ku6cdn.com
 domain:ku6img.com
@@ -563,6 +571,7 @@ domain:letv.com
 domain:letvcdn.com
 domain:letvimg.com
 domain:leyuansu.com
+domain:lezi.com
 domain:lifexue.com
 domain:lingxigames.com
 domain:lizhi.fm
@@ -572,6 +581,7 @@ domain:log-upload.mihoyo.com:@ads,@telemetry
 domain:log.hunantv.com:@ads,@telemetry
 domain:log.v2.hunantv.com:@ads,@telemetry
 domain:longtugame.com
+domain:lovengame.com
 domain:lrts.me
 domain:lsplayer.com
 domain:lstat.youku.com:@ads,@telemetry
@@ -721,7 +731,9 @@ domain:rongshuxia.com
 domain:rrmj.plus
 domain:rrsp.app
 domain:rrsp.com.cn
+domain:ruyi.cn
 domain:s-adashx.ut.youku.com:@ads,@telemetry
+domain:sanguosha.cn
 domain:sanguosha.com
 domain:sao.cn
 domain:saolife.com
@@ -736,6 +748,7 @@ domain:seasungames.com
 domain:seasunwbl.com
 domain:sfacg.com
 domain:sgamer.com
+domain:shengfm.cn
 domain:shengqugames.com
 domain:shoutanjjj.com
 domain:showstart.com
@@ -818,6 +831,7 @@ domain:vrzwk.net
 domain:vrzwk.top
 domain:vsread.com
 domain:wahlap.net
+domain:wan.com
 domain:wanmei.com
 domain:wanwan4399.com
 domain:wasu.cn
@@ -884,6 +898,7 @@ domain:yk-ssp.ad.youku.com:@ads
 domain:ykad-data.youku.com:@ads
 domain:ykimg.com
 domain:yo9.com
+domain:yokagames.com
 domain:yokaverse.com
 domain:youba.com
 domain:youku.com
@@ -918,6 +933,8 @@ domain:zhuoyou.com
 domain:zhuoyuegame.com
 domain:zjshulong.com
 domain:zongheng.com
+domain:zt-g.com
+domain:ztgame.com
 domain:zx.com
 full:ads3-normal-hl.zijieapi.com:@ads
 full:ads3-normal.zijieapi.com:@ads

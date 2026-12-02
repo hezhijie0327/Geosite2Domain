@@ -36,6 +36,7 @@ domain:izuiyou.com
 domain:jiayuan.com
 domain:jike.city
 domain:jikecdn.com
+domain:jyimg.com
 domain:krcom.cn
 domain:laiyagushi.com
 domain:log.mix.sina.com.cn:@ads
@@ -61,6 +62,7 @@ domain:sa.sina.cn:@ads
 domain:sbeacon.sina.com.cn:@ads,@telemetry
 domain:sdkclick.mobile.sina.cn:@ads
 domain:shihuo.cn
+domain:shihuocdn.cn
 domain:sina
 domain:sina.cn
 domain:sina.com
@@ -85,6 +87,7 @@ domain:uboxs.com
 domain:uneed.com
 domain:uneedx.com
 domain:videoself.cn
+domain:vipbaihe.com
 domain:vzuu.com
 domain:wapwbclick.mobile.sina.cn:@ads
 domain:wbclick.mobile.sina.cn:@ads

@@ -17,5 +17,6 @@ domain:ctexcel.us:@!cn
 domain:dlife.cn
 domain:mnc011.mcc460.pub.3gppnetwork.org
 domain:play.cn
+domain:teleai.com.cn
 domain:tv189.com
 domain:vnet.cn

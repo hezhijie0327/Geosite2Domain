@@ -67,6 +67,7 @@ domain:mamayz.cn
 domain:mamayz.com
 domain:mlzt.com.cn
 domain:mumbuy365.com
+domain:mykuaidi.com
 domain:nellit.cn
 domain:nellit.com.cn
 domain:nellit.info
@@ -103,6 +104,7 @@ domain:tianxiajiameng.cn
 domain:tianxiajiameng.com
 domain:tnettms.com
 domain:tuxi.com
+domain:uce.cn
 domain:udalogistic.cn
 domain:udalogistic.com
 domain:upfos.cn
