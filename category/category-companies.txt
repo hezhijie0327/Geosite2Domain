@@ -6740,6 +6740,7 @@ domain:vezet.ru
 domain:vfabric.net
 domain:vfsforgit.com
 domain:vfsforgit.org
+domain:vibes.ai
 domain:videobreakdown.com
 domain:videochampion.com
 domain:videoindexer.ai

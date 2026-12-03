@@ -527,6 +527,7 @@ domain:theinstagramhack.com
 domain:threads.com
 domain:threads.net
 domain:toplayerserver.com
+domain:vibes.ai
 domain:viewpointsfromfacebook.com
 domain:wa.me
 domain:web-instagram.net

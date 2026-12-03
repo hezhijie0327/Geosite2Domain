@@ -457,6 +457,7 @@ domain:95598.cn
 domain:95598pay.com
 domain:95ykf.com
 domain:962.net
+domain:96225.com
 domain:9718.com
 domain:97973.com
 domain:97ting.com
@@ -2321,6 +2322,8 @@ domain:cxzx10086.cn
 domain:cy.com
 domain:cyagen.com
 domain:cybtc.com
+domain:cyctapp.cn
+domain:cyctapp.com
 domain:cydiabc.top
 domain:cyol.com
 domain:cyol.net
@@ -2598,6 +2601,7 @@ domain:dongchedi.com
 domain:dongchediapp.com
 domain:dongdianqiu.com
 domain:dongguantoday.com
+domain:dongguantong.com.cn
 domain:dongjiao.cc
 domain:dongjiaoapp.com
 domain:dongqiudi.com
@@ -3024,6 +3028,7 @@ domain:flyme.cn
 domain:flyme.com
 domain:flymeauto.com
 domain:fm365.com
+domain:fmetro.net
 domain:fn-mart.com
 domain:fnjiasu.com
 domain:fnnas.com
@@ -3166,6 +3171,7 @@ domain:fymallqa7.com
 domain:fymallqa9.com
 domain:fzaqjy.com
 domain:fzfinancing.com
+domain:fzmtr.com
 domain:fzwqq.com
 domain:g.163.com:@ads
 domain:g.click.taobao.com:@ads
@@ -3426,6 +3432,8 @@ domain:gzmtrticket.com
 domain:gztv.com
 domain:gzurl.cn
 domain:gzwanju.com
+domain:gzyct.com
+domain:gzyctyxgs.cn
 domain:gzyowin.com
 domain:h-adashx.ut.ele.me:@ads,@telemetry
 domain:h-adashx.ut.taobao.com:@ads,@telemetry
@@ -3598,6 +3606,7 @@ domain:hktheone.com
 domain:hlgdata.com
 domain:hlzqgs.com
 domain:hm.baidu.com:@ads
+domain:hmhpay.com
 domain:hmma.baidu.com:@ads
 domain:hmxs.cn
 domain:hn-cbec.com
@@ -3853,6 +3862,11 @@ domain:hzchengdun.com
 domain:hzchengdun.net
 domain:hzdtv.tv
 domain:hzman.net
+domain:hzmetro.cn
+domain:hzmetro.com
+domain:hzmetro.com.cn
+domain:hzmetro.net
+domain:i-amtr.com
 domain:i.snssdk.com:@ads
 domain:i2oo.cn
 domain:i360mall.com
@@ -5307,7 +5321,9 @@ domain:mti100.com
 domain:mtime.cn
 domain:mtime.com
 domain:mting.info
+domain:mtr.bj.cn
 domain:mtrace.qq.com:@ads,@telemetry
+domain:mtrsz.com.cn
 domain:mtyun.com
 domain:mucang.cn
 domain:mucfc.com
@@ -6263,6 +6279,7 @@ domain:sgyouxi.com
 domain:shanbay.com
 domain:shang360.com
 domain:shangc.net
+domain:shanghaipass.com.cn
 domain:shanghairc.com
 domain:shanghongbei.com
 domain:shangshi360.com
@@ -6596,6 +6613,7 @@ domain:szhdy.com
 domain:szhk.com
 domain:szjlc.cn
 domain:szlcsc.com
+domain:szlhtram.com
 domain:szmc.net
 domain:sznews.com
 domain:szpgm.com
@@ -7870,7 +7888,6 @@ domain:xiguashipin.cn
 domain:xiguashipin.net
 domain:xiguavideo.cn
 domain:xiguavideo.net
-domain:xihuan
 domain:xilu.com
 domain:ximalaya.com
 domain:xin.xin
@@ -7918,10 +7935,15 @@ domain:xkw.com
 domain:xlcx.cn
 domain:xmcdn.com
 domain:xmcimg.com
+domain:xmecard.com
+domain:xmgdjt.com.cn
+domain:xmgdjt.net
+domain:xmgdjt.net.cn
 domain:xmhouse.com
 domain:xmoj.tech
 domain:xn--8y0a063a
 domain:xn--9krt00a
+domain:xn--ces58mzziik1c.com
 domain:xn--fiq53l6wcx3kp9bc7joo6apn8a.cn
 domain:xn--fiq53l6wcx3kp9bc7joo6apn8a.xn--fiqs8s
 domain:xn--fiq53l90et9fpncc7joo6apn8a.cn
@@ -7989,6 +8011,7 @@ domain:y43f6.cn
 domain:yaduo.com
 domain:yahui.cc
 domain:yamibo.com
+domain:yangct.cn
 domain:yangkeduo.com
 domain:yangshipin.cn
 domain:yangtse.com

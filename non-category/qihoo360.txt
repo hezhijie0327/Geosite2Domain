@@ -107,7 +107,6 @@ domain:wztsy.cn
 domain:wztsy.com
 domain:xiaoluyouxuan.com
 domain:xiaoluzhidian.com
-domain:xihuan
 domain:xjietiao.com
 domain:yiwanzhushou.com
 domain:youhua.com

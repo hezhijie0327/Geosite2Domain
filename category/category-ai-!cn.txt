@@ -1,7 +1,9 @@
 domain:agentclientprotocol.com
+domain:ai.meta.com
 domain:ai.studio
 domain:aicode.googleapis.com
 domain:aida.googleapis.com
+domain:aidemos.meta.com
 domain:aisandbox-pa.googleapis.com
 domain:aistudio.google.com
 domain:ant.dev
@@ -114,6 +116,7 @@ domain:labs.google.com
 domain:labstailwind.pa.googleapis.com
 domain:langchain.com
 domain:liveperson.net
+domain:llama.com
 domain:lmstudio.ai
 domain:lovart.ai
 domain:lpsnmedia.net
@@ -174,6 +177,7 @@ domain:trae.ai:@!cn
 domain:tripo3d.ai
 domain:turn.livekit.cloud
 domain:typesafe.ai
+domain:vibes.ai
 domain:windsurf.build
 domain:windsurf.com
 domain:x.ai
