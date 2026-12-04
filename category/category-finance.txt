@@ -407,6 +407,7 @@ domain:otpbank.ru
 domain:parsian-bank.com
 domain:payment.ru
 domain:paypay-bank.co.jp
+domain:payzonaecom.com
 domain:pervbank.ru
 domain:phoenix-ca.ru
 domain:pikhtabank.ru
