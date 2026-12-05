@@ -10,9 +10,13 @@ domain:oaiusercontent.com
 domain:openai.com
 domain:openai.com.cdn.cloudflare.net
 domain:openai.org
+domain:openaimerge.com
+domain:searchgpt.com
 domain:sora.com
 domain:turn.livekit.cloud
 full:browser-intake-datadoghq.com:@ads,@telemetry
+full:o207216.ingest.sentry.io:@ads,@telemetry
+full:o207216.ingest.us.sentry.io:@ads,@telemetry
 full:o33249.ingest.sentry.io:@ads,@telemetry
 full:o33249.ingest.us.sentry.io:@ads,@telemetry
 full:openai.qualtrics.com:@ads

@@ -240,7 +240,7 @@ domain:hkgcloudcs.com
 domain:hongxiu.com
 domain:hq-tracking.qq.com:@ads
 domain:hr-welink.com
-domain:htrace.wetvinfo.com:@ads,@telemetry
+domain:htrace.wetvinfo.com:@!cn,@ads,@telemetry
 domain:idcgcloudcs.com
 domain:idqqimg.com
 domain:iemiq.com

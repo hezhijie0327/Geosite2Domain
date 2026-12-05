@@ -698,7 +698,6 @@ domain:amzndns-cn.com:@cn
 domain:amzndns-cn.net:@cn
 domain:analog.com
 domain:analytics.163.com:@ads,@telemetry
-domain:analytics.tiktok.com:@ads
 domain:anav.com
 domain:andfx.net
 domain:anfensi.com
@@ -2085,7 +2084,6 @@ domain:drmcmm.baidu.com:@ads
 domain:drp321.com
 domain:druid.vip
 domain:drvceo.com
-domain:dt.dbankcloud.ru:@ads
 domain:dtstatic.com
 domain:du8.ltd
 domain:dualstack-logs.amap.com:@ads,@telemetry
@@ -2885,7 +2883,6 @@ domain:htcases.com
 domain:hteacher.net
 domain:htjsq.com
 domain:htjsq.mobi
-domain:htrace.wetvinfo.com:@ads,@telemetry
 domain:htsec.com
 domain:httpdns-api.aliyuncs.com:@ads
 domain:httpdns-browser.platform.dbankcloud.cn:@ads

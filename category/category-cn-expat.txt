@@ -54,6 +54,7 @@ domain:aliexpress.ru:@!cn
 domain:alihealth.hk:@!cn
 domain:alipay.hk:@!cn
 domain:alipaymo.com:@!cn
+domain:analytics.tiktok.com:@!cn,@ads
 domain:anker-in.com:@!cn
 domain:anker.com:@!cn
 domain:ankersolix.com:@!cn
@@ -163,6 +164,7 @@ domain:didiglobal.com:@!cn
 domain:didimobility.co.jp:@!cn
 domain:dola.com:@!cn
 domain:dreamcast.hk:@!cn
+domain:dt.dbankcloud.ru:@!cn,@ads
 domain:easebar.com:@!cn
 domain:emsec.hk:@!cn
 domain:esp32.com:@!cn
@@ -197,6 +199,7 @@ domain:hg-cdn.com:@!cn
 domain:hhtravel.com.tw:@!cn
 domain:hk.file.myqcloud.com:@!cn
 domain:hk.weibo.com:@!cn
+domain:htrace.wetvinfo.com:@!cn,@ads,@telemetry
 domain:huaweicloud-dns.net:@!cn
 domain:huaweicloud-dns.org:@!cn
 domain:ibytedtos.com:@!cn

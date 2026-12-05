@@ -1648,7 +1648,7 @@ domain:analvids.com
 domain:analytics-alv.google.com:@ads
 domain:analytics.cloud.unity3d.com:@ads,@telemetry
 domain:analytics.facebook.com:@ads
-domain:analytics.tiktok.com:@ads
+domain:analytics.tiktok.com:@!cn,@ads
 domain:analytics.vk.com:@ads
 domain:analytics.vpc.duolingo.com:@ads,@telemetry
 domain:analytictech.com
@@ -16209,6 +16209,7 @@ domain:op7979.com
 domain:opac-project.eu
 domain:openai.com
 domain:openai.org
+domain:openaimerge.com
 domain:openamt.com
 domain:openapiplatform.com
 domain:openapiservice.com
@@ -18689,6 +18690,7 @@ domain:seancody.com
 domain:seaofsolitude.com
 domain:seaporn.org
 domain:search.xxx
+domain:searchgpt.com
 domain:searchlightpictures.com
 domain:seasidestory.tokyo
 domain:seattlespheres.com
@@ -24697,6 +24699,8 @@ full:ntppool1.time.nl
 full:ntppool2.time.nl
 full:o.pki.goog:@cn
 full:o1158394.ingest.us.sentry.io:@telemetry
+full:o207216.ingest.sentry.io:@ads,@telemetry
+full:o207216.ingest.us.sentry.io:@ads,@telemetry
 full:o33249.ingest.sentry.io:@ads,@telemetry
 full:o33249.ingest.us.sentry.io:@ads,@telemetry
 full:o4504926511693824.ingest.sentry.io:@ads,@telemetry

@@ -180,7 +180,7 @@ domain:analytics-data.io
 domain:analytics.163.com:@ads,@telemetry
 domain:analytics.cloud.unity3d.com:@ads,@telemetry
 domain:analytics.facebook.com:@ads
-domain:analytics.tiktok.com:@ads
+domain:analytics.tiktok.com:@!cn,@ads
 domain:analytics.umetrip.com
 domain:analytics.vk.com:@ads
 domain:analytics.vpc.duolingo.com:@ads,@telemetry
@@ -305,7 +305,7 @@ domain:doubleclick.cn:@ads
 domain:doubleclick.com:@ads
 domain:doubleclick.net:@ads
 domain:drmcmm.baidu.com:@ads
-domain:dt.dbankcloud.ru:@ads
+domain:dt.dbankcloud.ru:@!cn,@ads
 domain:dualstack-logs.amap.com:@ads,@telemetry
 domain:duiwai.baidu.com:@ads
 domain:dup.baidustatic.com:@ads
@@ -395,7 +395,7 @@ domain:hao123union.baidu.com:@ads
 domain:hm.baidu.com:@ads
 domain:hmma.baidu.com:@ads
 domain:hq-tracking.qq.com:@ads
-domain:htrace.wetvinfo.com:@ads,@telemetry
+domain:htrace.wetvinfo.com:@!cn,@ads,@telemetry
 domain:httpool.com:@ads
 domain:hubcloud.com.cn
 domain:hwads-t.api.my7v.com:@ads
@@ -848,6 +848,8 @@ full:mc.yango.com:@ads,@telemetry
 full:metrics.21-school.ru:@ads,@telemetry
 full:metrika.kontur.ru:@ads,@telemetry
 full:new-adv.ozon.ru:@ads
+full:o207216.ingest.sentry.io:@ads,@telemetry
+full:o207216.ingest.us.sentry.io:@ads,@telemetry
 full:o33249.ingest.sentry.io:@ads,@telemetry
 full:o33249.ingest.us.sentry.io:@ads,@telemetry
 full:o4504926511693824.ingest.sentry.io:@ads,@telemetry
