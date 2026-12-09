@@ -15790,7 +15790,6 @@ domain:ntp.se
 domain:ntp.t.ring.gr.jp
 domain:ntp.tohoku.ac.jp
 domain:ntp.tut.ac.jp
-domain:ntp.ufe.cz
 domain:ntp0.ring.gr.jp
 domain:ntp1.jst.mfeed.ad.jp
 domain:ntp1.plala.or.jp
@@ -17834,6 +17833,8 @@ domain:qwant.de
 domain:qwant.fr
 domain:qwant.it
 domain:qwapi.com:@ads
+domain:qwen.ai
+domain:qwenlm.ai
 domain:qysg.cc
 domain:qysg7.buzz
 domain:qysg8.buzz
@@ -20662,7 +20663,6 @@ domain:tildacdn.net
 domain:tiltbrush.com
 domain:time-messenger.ru
 domain:time.gov
-domain:time.nrc.ca
 domain:timefxapp.com
 domain:timelinestoryteller.com
 domain:timerbank.ru
@@ -24675,10 +24675,10 @@ full:mzstorekit.itunes.apple.com:@cn
 full:nbbb1bb7.pmhcjk.com
 full:new-adv.ozon.ru:@ads
 full:np-edge.itunes.apple.com:@cn
-full:ntp-c.colorado.edu
 full:ntp.aliyun.com:@cn
 full:ntp.tencent.com:@cn
 full:ntp.time.nl
+full:ntp.ufe.cz
 full:ntp0.ntp-servers.net
 full:ntp1.aliyun.com:@cn
 full:ntp1.ntp-servers.net
@@ -24894,6 +24894,7 @@ full:stats.rustore.ru:@ads,@telemetry
 full:stats.telega.info:@ads,@telemetry
 full:stats.vk-portal.net:@ads,@telemetry
 full:status.alibabacloud.com:@cn
+full:stdtime.gov.hk
 full:stocks-sparkline-lb.apple.com.akadns.net:@cn
 full:stocks-sparkline.apple.com:@cn
 full:store.apple.com.edgekey.net.globalredir.akadns.net:@cn
@@ -24928,6 +24929,11 @@ full:t.mail.ru:@ads
 full:tac.googleapis.com:@cn
 full:target.vk.com:@ads
 full:tf-feedback.itunes.apple.com:@cn
+full:time.chu.nrc.ca
+full:time.hko.hk
+full:time.nrc.ca
+full:time.smg.gov.mo
+full:time.ufe.cz
 full:time.xtracloud.net:@cn
 full:tj-pod1-smp-device.apple.com:@cn
 full:tj-pod2-smp-device.apple.com:@cn
@@ -24942,10 +24948,6 @@ full:updates-http.cdn-apple.com.akadns.net:@cn
 full:updates-http.cdn-apple.com:@cn
 full:updates.cdn-apple.com:@cn
 full:upp.itunes.apple.com:@cn
-full:ut1-time.colorado.edu
-full:utcnist.colorado.edu
-full:utcnist2.colorado.edu
-full:utcnist3.colorado.edu
 full:valid.apple.com:@cn
 full:valid.origin-apple.com.akadns.net:@cn
 full:visor.sberbank.ru:@ads

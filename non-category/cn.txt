@@ -4801,8 +4801,6 @@ domain:qwdjapp.com
 domain:qweather.com
 domain:qweather.net
 domain:qweatherapi.com
-domain:qwen.ai
-domain:qwenlm.ai
 domain:qy.net
 domain:qyer.com
 domain:qyerstatic.com
