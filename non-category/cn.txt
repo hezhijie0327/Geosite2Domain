@@ -433,6 +433,8 @@ domain:activity05.com
 domain:activitybyte.com
 domain:acwifi.net
 domain:acwing.com
+domain:ad-cdn.qingting.fm:@ads
+domain:ad-cdn.qtfm.cn:@ads
 domain:ad.api.3g.youku.com:@ads
 domain:ad.api.mobile.youku.com:@ads
 domain:ad.api.moji.com:@ads
@@ -442,7 +444,9 @@ domain:ad.intl.xiaomi.com:@ads
 domain:ad.m.iqiyi.com:@ads
 domain:ad.mi.com:@ads
 domain:ad.mobile.youku.com:@ads
+domain:ad.qingting.fm:@ads
 domain:ad.qq.com:@ads
+domain:ad.qtfm.cn:@ads
 domain:ad.qun.qq.com:@ads
 domain:ad.sina.com.cn:@ads
 domain:ad.tencentmusic.com:@ads
@@ -474,6 +478,8 @@ domain:adhuanxiao.com
 domain:adimg.mobile.sina.cn:@ads
 domain:adimg.uve.weibo.com:@ads
 domain:adkwai.com:@ads
+domain:adlaunch.qingting.fm:@ads
+domain:adlaunch.qtfm.cn:@ads
 domain:admin5.com
 domain:admincdn.com
 domain:admob.xiaomi.com:@ads
@@ -4731,6 +4737,7 @@ domain:qingsongchou.com
 domain:qingstor.com
 domain:qingting.fm
 domain:qingtingai.net
+domain:qingtingfm.com
 domain:qingtingtrip.com
 domain:qingzhouip.com
 domain:qiniu.com

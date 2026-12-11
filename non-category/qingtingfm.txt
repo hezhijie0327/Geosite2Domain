@@ -1,2 +1,9 @@
+domain:ad-cdn.qingting.fm:@ads
+domain:ad-cdn.qtfm.cn:@ads
+domain:ad.qingting.fm:@ads
+domain:ad.qtfm.cn:@ads
+domain:adlaunch.qingting.fm:@ads
+domain:adlaunch.qtfm.cn:@ads
 domain:qingting.fm
+domain:qingtingfm.com
 domain:qtfm.cn
