@@ -23,6 +23,7 @@ domain:albank.ru
 domain:alefbank.com
 domain:alfa.me
 domain:alfabank.ru
+domain:alfabank.sale
 domain:alfabank.st
 domain:alfadirect.ru
 domain:ankb.ru
@@ -549,6 +550,7 @@ domain:t-investlab.ru
 domain:t-j.ru
 domain:t-ofp.ru
 domain:t-pulse.ru
+domain:t-static-wv.ru
 domain:t-static.ru
 domain:t-stekovka.ru
 domain:t-tech.dev
@@ -561,6 +563,7 @@ domain:tagbank.ru
 domain:tajimabank.co.jp
 domain:tatsotsbank.ru
 domain:tb-esim.ru
+domain:tb.ru
 domain:tbank-online.com
 domain:tbank.ru
 domain:tconf.ru

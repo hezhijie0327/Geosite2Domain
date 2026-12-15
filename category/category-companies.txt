@@ -2504,6 +2504,7 @@ domain:dotmac.de
 domain:doubleclick-cn.net:@ads
 domain:doubleclick.cn:@ads
 domain:doubleclick.com:@ads
+domain:doubleclick.ne.jp:@ads
 domain:doubleclick.net:@ads
 domain:douwriteright.com
 domain:download.windowsupdate.com:@cn
@@ -3153,6 +3154,7 @@ domain:g-ib.sg
 domain:g-ib.us
 domain:g-technology.com
 domain:g-tun.com
+domain:g.ai
 domain:g.cn:@cn
 domain:g.co
 domain:g.dev
@@ -7391,6 +7393,7 @@ domain:yourmonsterbeats.com
 domain:yourvserver.net
 domain:youtu.be
 domain:youtube
+domain:youtube-3rd-party.com
 domain:youtube-nocookie.com
 domain:youtube.ae
 domain:youtube.al

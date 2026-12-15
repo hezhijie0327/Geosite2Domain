@@ -181,6 +181,7 @@ domain:docs.new
 domain:doubleclick-cn.net:@ads
 domain:doubleclick.cn:@ads
 domain:doubleclick.com:@ads
+domain:doubleclick.ne.jp:@ads
 domain:doubleclick.net:@ads
 domain:episodic.com
 domain:fastlane.ci
@@ -201,6 +202,7 @@ domain:foofle.com
 domain:froogle.com
 domain:fuchsia.dev
 domain:g-tun.com
+domain:g.ai
 domain:g.cn:@cn
 domain:g.co
 domain:g.dev
@@ -682,6 +684,7 @@ domain:xn--qcka1pmc
 domain:xplr.co
 domain:youtu.be
 domain:youtube
+domain:youtube-3rd-party.com
 domain:youtube-nocookie.com
 domain:youtube.ae
 domain:youtube.al

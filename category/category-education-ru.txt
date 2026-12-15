@@ -17,4 +17,5 @@ domain:sgo171.ru
 domain:sgo41.ru
 domain:sgoedu74.ru
 domain:tak-pravilno.com
+domain:tomyo.app
 domain:ulyanovsk-sgo-cit73.ru

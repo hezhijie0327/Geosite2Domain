@@ -70,6 +70,7 @@ domain:t-investlab.ru
 domain:t-j.ru
 domain:t-ofp.ru
 domain:t-pulse.ru
+domain:t-static-wv.ru
 domain:t-static.ru
 domain:t-stekovka.ru
 domain:t-tech.dev
@@ -79,6 +80,7 @@ domain:t-technologies.ru
 domain:t-tolk.ru
 domain:t.finance
 domain:tb-esim.ru
+domain:tb.ru
 domain:tbank-online.com
 domain:tbank.ru
 domain:tconf.ru
