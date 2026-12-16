@@ -24,7 +24,6 @@ domain:123957.com
 domain:123pan.cn
 domain:123pan.com
 domain:123panpay.com
-domain:alicloudccp.com
 domain:alipan.com
 domain:aliyundrive.cloud
 domain:aliyundrive.com

@@ -286,7 +286,6 @@ domain:cupid.iqiyi.com:@ads
 domain:cxhub.ru:@ads
 domain:da.hunantv.com:@ads
 domain:da.mgtv.com:@ads
-domain:data.flurry.com
 domain:data.microsoft.com:@telemetry
 domain:data.mistat.india.xiaomi.com:@ads,@telemetry
 domain:data.mistat.intl.xiaomi.com:@ads,@telemetry
@@ -340,6 +339,7 @@ domain:fclog.baidu.com:@ads,@telemetry
 domain:fcmatch.google.com:@ads
 domain:fenxi.360.cn:@ads
 domain:fenxi.com:@ads
+domain:flurry.com
 domain:fourier.taobao.com:@ads
 domain:fout.jp:@ads
 domain:fpb.sohu.com:@ads

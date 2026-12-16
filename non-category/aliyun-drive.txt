@@ -1,4 +1,3 @@
-domain:alicloudccp.com
 domain:alipan.com
 domain:aliyundrive.cloud
 domain:aliyundrive.com

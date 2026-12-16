@@ -20676,6 +20676,7 @@ domain:timesmembership.com
 domain:timestalks.com
 domain:timeweb.cloud
 domain:timeweb.com
+domain:timeweb.org
 domain:timeweb.tech
 domain:timewebcloud.kz
 domain:timi1.me
@@ -21067,8 +21068,11 @@ domain:tvmost.com.hk
 domain:tvnaviweb.jp
 domain:tvoyodbo.online
 domain:tvpromise.com
+domain:tw1.ru
+domain:tw1.su
 domain:tw985.com
 domain:twavking.com
+domain:twc1.net
 domain:twca.com.tw
 domain:twcomix.com
 domain:twcstorage.ru
@@ -21247,6 +21251,7 @@ domain:uncensoredhentai.xxx
 domain:uncensoredsexparties.com
 domain:underhentai.net
 domain:underlords.com
+domain:undetectable.ai
 domain:unext-info.jp
 domain:unext.co.jp
 domain:unext.jp
@@ -22473,6 +22478,7 @@ domain:webpass.net
 domain:webpkgcache.com
 domain:webrtc.org
 domain:website-files.com
+domain:webtm.ru
 domain:webtoons.com
 domain:webtoonscorp.com
 domain:webtype.com
@@ -24106,6 +24112,7 @@ domain:zerohedge.com
 domain:zeronet.io
 domain:zert.ch
 domain:zettai-ero.com
+domain:zh.okaapps.com:@cn
 domain:zh99.net
 domain:zhaimankan.com
 domain:zhainanjidi.xyz
@@ -25148,7 +25155,6 @@ regexp:.+\.awsdns-[0-9][0-9]\.(co\.uk|com|net|org)$
 regexp:.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)$:@cn
 regexp:.+\.awsdns-cn-[0-9][a-e0-9]\.cn$:@cn
 regexp:.+\.dkr\.ecr\.[^\.]+\.amazonaws\.com$
-regexp:^(.+\.)*zh\.okaapps\.com$:@cn
 regexp:^[0-9]+vod-adaptive\.akamaized\.net$
 regexp:^cdn\d-epicgames-\d+\.file\.myqcloud\.com$:@cn
 regexp:^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$

@@ -1,2 +1,2 @@
 domain:okaapps.com
-regexp:^(.+\.)*zh\.okaapps\.com$:@cn
+domain:zh.okaapps.com:@cn

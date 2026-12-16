@@ -1,7 +1,6 @@
 domain:1rx.io:@ads
 domain:2mdn-cn.net:@ads
 domain:2mdn.net:@ads
-domain:51.la
 domain:51y5.net
 domain:7box.vip:@ads
 domain:a.adtng.com
@@ -296,7 +295,6 @@ domain:cupid.iqiyi.com:@ads
 domain:cxhub.ru:@ads
 domain:da.hunantv.com:@ads
 domain:da.mgtv.com:@ads
-domain:data.flurry.com
 domain:data.mistat.india.xiaomi.com:@ads,@telemetry
 domain:data.mistat.intl.xiaomi.com:@ads,@telemetry
 domain:data.mistat.rus.xiaomi.com:@ads,@telemetry

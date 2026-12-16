@@ -4,6 +4,7 @@ domain:adash.man.aliyuncs.com:@ads,@telemetry
 domain:alibabadns.com
 domain:alicdn.com
 domain:alicloudapi.com
+domain:alicloudccp.com
 domain:alidayu.com
 domain:alidns.com
 domain:aligfwaf.com

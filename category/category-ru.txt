@@ -709,6 +709,7 @@ domain:tildacdn.com
 domain:tildacdn.net
 domain:timeweb.cloud
 domain:timeweb.com
+domain:timeweb.org
 domain:timeweb.tech
 domain:timewebcloud.kz
 domain:tinkoff-group.com
@@ -728,6 +729,7 @@ domain:tracker.my.com:@ads
 domain:trbcdn.net
 domain:turbopages.org
 domain:tvoyodbo.online
+domain:twc1.net
 domain:ubs.com
 domain:ucoz.ae
 domain:ucoz.club

@@ -6523,6 +6523,7 @@ domain:timefxapp.com
 domain:timelinestoryteller.com
 domain:timeweb.cloud
 domain:timeweb.com
+domain:timeweb.org
 domain:timeweb.tech
 domain:timewebcloud.kz
 domain:tinkerboxapp.com
@@ -6585,6 +6586,9 @@ domain:tusco.ru
 domain:tvappstore.net
 domain:tvoyodbo.online
 domain:tvpromise.com
+domain:tw1.ru
+domain:tw1.su
+domain:twc1.net
 domain:twcstorage.ru
 domain:tweakadmin.com
 domain:tweakfilms.com
@@ -6926,6 +6930,7 @@ domain:webobjects.net
 domain:webpass.net
 domain:webpkgcache.com
 domain:webrtc.org
+domain:webtm.ru
 domain:webtoons.com
 domain:webtoonscorp.com
 domain:webvisor.com:@ads,@telemetry

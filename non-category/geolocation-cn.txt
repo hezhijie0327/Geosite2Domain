@@ -432,7 +432,6 @@ domain:8gcdp.cn
 domain:8m2.net
 domain:8n82b.cn
 domain:8uri.cn
-domain:900.la
 domain:900cha.com
 domain:91.com
 domain:917.com
