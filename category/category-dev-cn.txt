@@ -80,6 +80,7 @@ domain:kaihong.com
 domain:linglong.space
 domain:linyaps.org.cn
 domain:mindspore.cn
+domain:moark.com
 domain:mysxl.cn
 domain:nnthink.com
 domain:oend.net

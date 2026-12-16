@@ -4,6 +4,7 @@ domain:antafu.com
 domain:antaq.com
 domain:aorizon.cn
 domain:api-building.fun
+domain:appmiaoda.com
 domain:askdiandian.com
 domain:baichuan-ai.com
 domain:bigmodel.cn
@@ -102,6 +103,7 @@ domain:sensetime.com
 domain:shunjing.xin
 domain:skillhub.cn
 domain:sleeplesshorizon.cn
+domain:tabbit.com
 domain:tapnow.top
 domain:tcwqqdy.guru
 domain:tiangong.cn

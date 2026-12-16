@@ -16216,6 +16216,7 @@ domain:op7979.com
 domain:opac-project.eu
 domain:openai.com
 domain:openai.org
+domain:openaifoundation.org
 domain:openaimerge.com
 domain:openamt.com
 domain:openapiplatform.com
@@ -20182,6 +20183,7 @@ domain:t.finance
 domain:t.me
 domain:t2.ru
 domain:t66y.com
+domain:tabbit.ai
 domain:taboola.com
 domain:tabooporn.tv
 domain:tabooporns.com
