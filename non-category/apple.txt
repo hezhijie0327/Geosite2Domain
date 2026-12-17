@@ -1428,6 +1428,7 @@ full:adcdownload.apple.com:@cn
 full:amp-api-edge-lb-cn.itunes-apple.com.akadns.net:@cn
 full:amp-api-edge-lb.itunes-apple.com.akadns.net:@cn
 full:amp-api-edge.apps.apple.com:@cn
+full:amp-api-edge.media.apple.com:@cn
 full:amp-api-edge.music.apple.com:@cn
 full:amp-api-search-edge.apps.apple.com:@cn
 full:amp-api-updates.apps.apple.com:@cn
@@ -1605,6 +1606,7 @@ full:s2.mzstatic.com:@cn
 full:s3.mzstatic.com:@cn
 full:s4.mzstatic.com:@cn
 full:s5.mzstatic.com:@cn
+full:sandbox.itunes.apple.com:@cn
 full:se-edge.itunes.apple.com:@cn
 full:se2.itunes.apple.com:@cn
 full:search.itunes.apple.com:@cn

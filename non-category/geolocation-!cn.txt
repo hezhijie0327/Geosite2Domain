@@ -24292,6 +24292,7 @@ full:amc.yandex.ru:@ads
 full:amp-api-edge-lb-cn.itunes-apple.com.akadns.net:@cn
 full:amp-api-edge-lb.itunes-apple.com.akadns.net:@cn
 full:amp-api-edge.apps.apple.com:@cn
+full:amp-api-edge.media.apple.com:@cn
 full:amp-api-edge.music.apple.com:@cn
 full:amp-api-search-edge.apps.apple.com:@cn
 full:amp-api-updates.apps.apple.com:@cn
@@ -24862,6 +24863,7 @@ full:s5.mzstatic.com:@cn
 full:sa78gs.wpc.edgecastcdn.net
 full:safebrowsing-cache.google.com:@cn
 full:safebrowsing.googleapis.com:@cn
+full:sandbox.itunes.apple.com:@cn
 full:sdx.microsoft.com:@cn
 full:se-edge.itunes.apple.com:@cn
 full:se2.itunes.apple.com:@cn

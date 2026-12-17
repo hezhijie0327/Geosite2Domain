@@ -1884,6 +1884,7 @@ full:agb9r0ad.qllfkl.com
 full:alibaba.cdn.steampipe.steamcontent.com:@cn
 full:amp-api-edge-lb-cn.itunes-apple.com.akadns.net:@cn
 full:amp-api-edge-lb.itunes-apple.com.akadns.net:@cn
+full:amp-api-edge.media.apple.com:@cn
 full:amp-api-edge.music.apple.com:@cn
 full:amp-api.music.apple.com:@cn
 full:amp-api.podcasts.apple.com:@cn
@@ -2077,6 +2078,7 @@ full:roovza-launches.appsflyersdk.com:@!cn
 full:roovza.inapps.appsflyersdk.com:@!cn
 full:roovza.launches.appsflyersdk.com:@!cn
 full:roovza.skadsdk.appsflyersdk.com:@!cn
+full:sandbox.itunes.apple.com:@cn
 full:scc-hamivideo.cdn.hinet.net
 full:scc.ott.hinet.net
 full:se-edge.itunes.apple.com:@cn

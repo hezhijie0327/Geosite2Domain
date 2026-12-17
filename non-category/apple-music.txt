@@ -9,6 +9,7 @@ domain:applemusicfestival.com
 domain:music.apple.com
 domain:musickit.net
 domain:wwwapplemusic.com
+full:amp-api-edge.media.apple.com:@cn
 full:amp-api-edge.music.apple.com:@cn
 full:amp-api.music.apple.com:@cn
 full:js-cdn.music.apple.com:@cn
