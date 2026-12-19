@@ -4225,6 +4225,7 @@ domain:bokepseks.org
 domain:bokepvidz.com
 domain:boldgrid.com
 domain:bollywoodlife.com
+domain:bolt.new
 domain:boltdns.net
 domain:bondagecomixxx.net
 domain:bondagesex-xxx.com
@@ -9802,6 +9803,8 @@ domain:gopayments.com
 domain:gopivotal.com
 domain:gopivotal.net
 domain:goporngate.com
+domain:goq.co.jp
+domain:goqsystem.com
 domain:goragay.com
 domain:gordonmoore.com
 domain:gorin.jp
@@ -13195,6 +13198,9 @@ domain:lostbetsgames.com
 domain:lotcrap.com
 domain:louisvuitton.cn:@cn
 domain:louisvuitton.com
+domain:lovable.app
+domain:lovable.dev
+domain:lovableproject.com
 domain:lovart.ai
 domain:love-sextoys.co.uk
 domain:love4porn.com
@@ -19004,6 +19010,7 @@ domain:sgspt.buzz
 domain:sh-xuxingda.com
 domain:sh83.xyz
 domain:shadbase.com
+domain:shadcn.com
 domain:shadowcomplex.com
 domain:shadowlaunch.com
 domain:shadowslaves.com
@@ -20009,6 +20016,8 @@ domain:sun.com
 domain:sunbingo.co.uk
 domain:sundanceignite2016.com
 domain:sundayready.com
+domain:suno.ai
+domain:suno.com
 domain:sunporno.com
 domain:supadou.blogism.jp
 domain:supanimegames.com
@@ -21040,6 +21049,7 @@ domain:tunsafe.com
 domain:turbo.com
 domain:turbogvideos.com
 domain:turbopages.org
+domain:turborepo.dev
 domain:turborepo.org
 domain:turbotax.com
 domain:turkeyblocks.org
@@ -21376,6 +21386,9 @@ domain:uxzw.club
 domain:v-av.com
 domain:v.gd
 domain:v.ps
+domain:v0.app
+domain:v0.com
+domain:v0.dev
 domain:v2ex.co
 domain:v2ex.com
 domain:v2fly.org
@@ -21537,7 +21550,9 @@ domain:veporn.com
 domain:vepornhd.club
 domain:veporno.net
 domain:vercel-dns.com
+domain:vercel-insights.com
 domain:vercel-status.com
+domain:vercel-storage.com
 domain:vercel.app
 domain:vercel.blog
 domain:vercel.com

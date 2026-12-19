@@ -580,6 +580,8 @@ domain:glitchproductions.store
 domain:gmossp-sp.jp:@ads
 domain:goldnikeclub.com
 domain:gonike.com
+domain:goq.co.jp
+domain:goqsystem.com
 domain:gscanada.info
 domain:gsccdn.com
 domain:gslink.us
