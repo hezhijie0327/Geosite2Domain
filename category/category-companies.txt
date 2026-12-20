@@ -1240,6 +1240,8 @@ domain:baselinestudy.org
 domain:baterias-hp.com
 domain:bazel.build
 domain:bdn.dev
+domain:beastgames.com
+domain:beastphilanthropy.org
 domain:beatbd.com
 domain:beatbydre2013.com
 domain:beatbydreheadphonesonsale.com
@@ -3015,6 +3017,7 @@ domain:feacbook.com
 domain:feacbooke.com
 domain:feacebook.com
 domain:feanonlinear.com
+domain:feastables.com
 domain:featurecam.com
 domain:fecbbok.com
 domain:fecbooc.com
@@ -4772,6 +4775,7 @@ domain:lovina.app
 domain:lrfdsoftware.com
 domain:ls-apple.com.akadns.net
 domain:luckysrv.de
+domain:lunchly.com
 domain:lunchwithpype.com
 domain:lvcampaign.com:@cn
 domain:lync.cn:@cn
@@ -5265,6 +5269,9 @@ domain:mpgw-my.com
 domain:mpnevolution.com
 domain:mr-apple.com.tw
 domain:mradx.net
+domain:mrbeast.store
+domain:mrbeastburger.com
+domain:mrbeastjobs.com
 domain:mrgcdn.ru
 domain:ms-studiosmedia.com
 domain:ms.dzen.ru:@ads
@@ -6503,6 +6510,7 @@ domain:theinstagramhack.com
 domain:theintelstore.com
 domain:theinventionworks.com
 domain:theinventionworks.net
+domain:themostdangerousgames.com
 domain:thequestion.ru
 domain:thinkboxsoftware.com
 domain:thinkdifferent.us

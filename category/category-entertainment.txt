@@ -102,6 +102,7 @@ domain:applemusicconnect.com
 domain:applemusicfestival.com
 domain:applepodcasts.com
 domain:appmedia.jp
+domain:arcane.com
 domain:archiveofourown.com
 domain:archiveofourown.net
 domain:archiveofourown.org
@@ -125,6 +126,7 @@ domain:bahamut.com.tw
 domain:bamgrid.com
 domain:bamtech.net
 domain:bandcamp.com
+domain:bandletale.com
 domain:bang-dream.com
 domain:bangumi.tv
 domain:battle.net
@@ -237,6 +239,7 @@ domain:colorfulstage.com
 domain:comic-growl.com
 domain:comicbushi-web.com
 domain:commandandconquer.com
+domain:competetft.com
 domain:conquerwithcharacter.com
 domain:content-ause1-ur-discovery1.uplynk.com
 domain:convrgencegame.com
@@ -463,6 +466,7 @@ domain:electronicarts.fr
 domain:elpionero.es
 domain:embark-studios.com
 domain:embark.games
+domain:emea-competitiveops.com
 domain:enlisted.net
 domain:epicgames.com
 domain:epicgames.dev
@@ -651,6 +655,7 @@ domain:hbotvsales.com
 domain:heaven-burns-red.com
 domain:heroesofdragonage.com
 domain:heroesofthestorm.com
+domain:hextechmayhem.com
 domain:hibiki-cast.jp
 domain:hidive.com
 domain:highmoonstudios.com
@@ -1145,6 +1150,8 @@ domain:playmation.com
 domain:playnintendo.com
 domain:playoverwatch.com
 domain:playparagon.com
+domain:playriftbound.com
+domain:playruneterra.com
 domain:playshow.io
 domain:playshowtv.com
 domain:playstation
@@ -1232,6 +1239,7 @@ domain:rbxcdn.com
 domain:rbxinfra.net
 domain:rbxlabs.com
 domain:rbxtrk.com
+domain:rdatasrv.net
 domain:reachthefinals.com
 domain:realityscan.com
 domain:realsound.jp
@@ -1246,20 +1254,27 @@ domain:restream-media.net
 domain:restream.ru
 domain:revuestarlight.com
 domain:rewrite-anime.tv
+domain:rgmerch.io
 domain:rgpub.io
 domain:riot-games.com
+domain:riot-store.co.kr
 domain:riot.com
 domain:riot.net
+domain:riotcdn.com
 domain:riotcdn.net
+domain:riotesports.com
+domain:riotesportsdata.com
 domain:riotforgegames.com
 domain:riotgames.co.kr
 domain:riotgames.com
 domain:riotgames.info
+domain:riotgames.io
 domain:riotgames.jp
 domain:riotgames.net
 domain:riotgames.tv
 domain:riotpin.com
 domain:riotpoints.com
+domain:riotsports.com
 domain:ro-blox.com
 domain:roadblocks.com
 domain:roblocks.com
@@ -1349,6 +1364,7 @@ domain:snowmiku.com
 domain:solidstate.com
 domain:sonematic.net
 domain:sonemic.com
+domain:songofnunu.com
 domain:sonyclassics.com
 domain:sonyentertainmentnetwork.com
 domain:sonypictures.com
@@ -1462,14 +1478,17 @@ domain:swtor.net
 domain:syosetu.com
 domain:take2games.com
 domain:tarkov.com
+domain:teamfighttactics.com
 domain:teamneedforspeed.com
 domain:teinon.net
 domain:tellmewhygame.com
+domain:tellstones.com
 domain:tgdaily.co.kr
 domain:theater-kktv.cdn.hinet.net
 domain:thedreadwolfrises.com
 domain:thehulubraintrust.com
 domain:thelegendarystarfy.com
+domain:themageseeker.com
 domain:themarvelexperiencetour.com
 domain:themoviedb.org
 domain:thesims.com
@@ -1561,6 +1580,7 @@ domain:uo.com
 domain:uoherald.com
 domain:uplay.com
 domain:uxzw.club
+domain:valorantesports.com
 domain:valve.net
 domain:valvesoftware.com
 domain:vhx.tv
@@ -1621,6 +1641,7 @@ domain:wiisports.com
 domain:wiisportsresort.com
 domain:wiiugamepad.com
 domain:wiivc.net
+domain:wildriftesports.com
 domain:wimpmusic.com
 domain:wink.am
 domain:wink.ru
@@ -2071,6 +2092,7 @@ full:pubg1.battleye.com
 full:pvr-hamivideo.cdn.hinet.net
 full:q676790b.pmhcjk.com
 full:radio.itunes.apple.com:@cn
+full:riotgamespatcher-a.akamaihd.net
 full:roblox-load-generator-configuration.s3.us-east-2.amazonaws.com
 full:roblox-poc.global.ssl.fastly.net
 full:robloxcorp.s.llnwi.net

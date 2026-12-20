@@ -53,6 +53,7 @@ domain:hailuoai.com
 domain:happyhorse.cn
 domain:happyshrimp.cn
 domain:hi-butterfly.cn
+domain:hivoice.cn
 domain:hunyuan.tencent.com
 domain:instreet.com
 domain:kakaxing.com
@@ -67,6 +68,7 @@ domain:linka2a.net
 domain:maoxiangai.com
 domain:marscode.cn
 domain:marscode.com.cn
+domain:marvis.qq.com
 domain:mcbaas.work
 domain:mcdemo.show
 domain:mchost.guru
@@ -77,6 +79,8 @@ domain:metaso.cn
 domain:miaibox.com
 domain:miaoda.cn
 domain:miaoyanai.com
+domain:mimo.mi.com
+domain:mimo.xiaomi.com
 domain:minimaxi.com
 domain:moonshot.cn
 domain:myparallelstory.com
@@ -103,6 +107,7 @@ domain:sensetime.com
 domain:shunjing.xin
 domain:skillhub.cn
 domain:sleeplesshorizon.cn
+domain:stepfun.com
 domain:tabbit.com
 domain:tapnow.top
 domain:tcwqqdy.guru
@@ -112,6 +117,8 @@ domain:tongyi.com
 domain:trae.cn
 domain:trae.com.cn
 domain:trae.guru
+domain:unisound.com
+domain:wenxin.baidu.com
 domain:workbuddy.cn
 domain:workbuddy.host
 domain:xiaoaiassist.com
@@ -120,10 +127,10 @@ domain:xiaomimimo.com
 domain:xiezuocat.com
 domain:xinghuo.xfyun.cn
 domain:xingyeai.com
-domain:yiyan.baidu.com
 domain:yoma.cn
 domain:yuanbao.tencent.com
 domain:yuanqi.tencent.com
+domain:yunzhisheng.cn
 domain:yzsgo.com
 domain:z.ai
 domain:zhiexa.com

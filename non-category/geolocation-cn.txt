@@ -3603,6 +3603,7 @@ domain:hismarttv.com
 domain:hitevision-solutions.com
 domain:hitv.com
 domain:hiu58.cn
+domain:hivoice.cn
 domain:hiyd.com
 domain:hjapi.com
 domain:hjfile.cn
@@ -6549,6 +6550,7 @@ domain:stcn.com
 domain:stdaily.com
 domain:steam302.xyz
 domain:steampp.net
+domain:stepfun.com
 domain:stkfanli.com
 domain:sto-express.cn
 domain:sto-express.com
@@ -7230,6 +7232,7 @@ domain:uniscan.cn
 domain:unisdigital.com
 domain:unisemicon.com
 domain:unisoc.com
+domain:unisound.com
 domain:unispc.com
 domain:uniswdc.com
 domain:unity.cn
@@ -8257,6 +8260,7 @@ domain:yunxindns.com
 domain:yunxinfw.com
 domain:yunxiu.com
 domain:yunzhijia.com
+domain:yunzhisheng.cn
 domain:yunzhuxue.com
 domain:yupao.com
 domain:yupaowang.com
