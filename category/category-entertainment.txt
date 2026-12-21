@@ -1607,6 +1607,7 @@ domain:viu.com
 domain:viu.tv
 domain:vod360.net
 domain:vol.moe
+domain:volna.top
 domain:vrchat.cloud
 domain:vrchat.com
 domain:vrchat.net

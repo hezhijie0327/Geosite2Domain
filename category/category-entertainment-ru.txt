@@ -29,6 +29,7 @@ domain:start.ru
 domain:trbcdn.net
 domain:tvigle.ru
 domain:viju.ru
+domain:volna.top
 domain:wink.am
 domain:wink.ru
 full:kp-config-smart-tv.akamaized.net
