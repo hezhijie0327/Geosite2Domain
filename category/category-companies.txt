@@ -240,6 +240,7 @@ domain:aesworkshops.com
 domain:affinity.api.serifservices.com
 domain:affinity.studio
 domain:aggresmart.com:@cn
+domain:ai.dev
 domain:ai.studio
 domain:air-watch.com
 domain:airgonetworks.com

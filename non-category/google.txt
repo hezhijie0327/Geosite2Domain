@@ -21,6 +21,7 @@ domain:advertiserscommunity.com:@ads
 domain:adwords-community.com:@ads
 domain:adwords.com:@ads
 domain:adwordsexpress.com:@ads
+domain:ai.dev
 domain:ai.studio
 domain:analytics-alv.google.com:@ads
 domain:android
