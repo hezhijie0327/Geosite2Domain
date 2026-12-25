@@ -3234,6 +3234,7 @@ domain:geekpark.net
 domain:geektool.top
 domain:geely.com
 domain:geetest.com
+domain:geevisit.com
 domain:gefund.com.cn
 domain:gei6.com
 domain:geilicdn.com
@@ -3367,6 +3368,7 @@ domain:grzq.com
 domain:gsadds.com
 domain:gsctyiptv.cn
 domain:gseen.com
+domain:gsensebot.com
 domain:gsgh.cn
 domain:gsjtyiptv.cn
 domain:gslbdns.com
