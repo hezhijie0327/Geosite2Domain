@@ -855,6 +855,7 @@ full:metrika.kontur.ru:@ads,@telemetry
 full:new-adv.ozon.ru:@ads
 full:o207216.ingest.sentry.io:@ads,@telemetry
 full:o207216.ingest.us.sentry.io:@ads,@telemetry
+full:o30969.ingest.us.sentry.io:@ads,@telemetry
 full:o33249.ingest.sentry.io:@ads,@telemetry
 full:o33249.ingest.us.sentry.io:@ads,@telemetry
 full:o4504926511693824.ingest.sentry.io:@ads,@telemetry

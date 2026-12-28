@@ -7,6 +7,7 @@ domain:kartaslov.ru
 domain:mel.fm
 domain:melfm.ru
 domain:obr03.ru
+domain:omgtu.ru
 domain:pishi-pravilno.ru
 domain:pravilno-pishem.ru
 domain:setevoygorodkrasnodar.ru

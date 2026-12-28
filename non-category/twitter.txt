@@ -22,3 +22,4 @@ domain:twttr.net
 domain:twvid.com
 domain:vine.co
 domain:x.com
+full:o30969.ingest.us.sentry.io:@ads,@telemetry

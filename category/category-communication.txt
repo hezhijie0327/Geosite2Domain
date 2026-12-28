@@ -116,6 +116,7 @@ domain:slackb.com
 domain:slackcertified.com
 domain:slackdemo.com
 domain:slackhq.com
+domain:stel.com
 domain:t.me
 domain:tdesktop.com
 domain:teamspeak-services.com

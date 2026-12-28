@@ -106,6 +106,7 @@ domain:soyjak.st
 domain:spacebattles.com
 domain:v2ex.co
 domain:v2ex.com
+domain:v2ex.pro
 domain:xda-cdn.com
 domain:xda-developers.com
 domain:xdaforums.com
