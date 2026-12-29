@@ -8,3 +8,5 @@ domain:wordpress.tv
 domain:wp-themes.com
 domain:wp.com
 domain:wpvip.com
+full:stats.wordpress.com:@telemetry
+full:stats.wp.com:@telemetry

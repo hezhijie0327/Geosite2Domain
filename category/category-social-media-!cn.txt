@@ -10,6 +10,7 @@ domain:acheterfollowersinstagram.com
 domain:ads-twitter.com:@ads
 domain:adv.vk.com:@ads
 domain:advancediddetection.com
+domain:alive.bar
 domain:analytics.facebook.com:@ads
 domain:analytics.vk.com:@ads
 domain:apiok.ru
@@ -562,6 +563,7 @@ domain:twttr.net
 domain:twvid.com
 domain:userapi.com
 domain:userapi.ru
+domain:utopia.cool
 domain:viewpointsfromfacebook.com
 domain:vine.co
 domain:vk-analytics.ru:@ads
@@ -612,6 +614,7 @@ domain:zuckerberg.com
 domain:zuckerberg.net
 full:adblogger.vk.com:@ads
 full:adblogger.vk.ru:@ads
+full:ads-api.twitter.com:@ads
 full:ads.vk.com:@ads
 full:ads.vk.ru:@ads
 full:adv.vk.ru:@ads

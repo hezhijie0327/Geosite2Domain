@@ -173,6 +173,7 @@ domain:cdngslb.com
 domain:cheng.xin
 domain:cloudeagle.cn
 domain:cn-beijing.aliyuncs.com
+domain:cn-beijing.maas.aliyuncs.com
 domain:cn-chengdu.aliyuncs.com
 domain:cn-guangzhou.aliyuncs.com
 domain:cn-hangzhou.aliyuncs.com
@@ -184,6 +185,7 @@ domain:cnzz.com
 domain:cueme.cn
 domain:damai.cn
 domain:danniao.com
+domain:dashscope.aliyuncs.com
 domain:dayu.com
 domain:ddurl.to
 domain:dfkhgj.com

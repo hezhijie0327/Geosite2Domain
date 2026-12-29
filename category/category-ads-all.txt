@@ -92,8 +92,10 @@ domain:adpm.app.qq.com:@ads
 domain:ads-api-o.api.leiniao.com:@ads
 domain:ads-api-t.my7v.com:@ads
 domain:ads-api.duolingo.com:@ads
+domain:ads-api.tiktok.com:@!cn,@ads
 domain:ads-o.res.leiniao.com:@ads
 domain:ads-pixiv.net:@ads
+domain:ads-sg.tiktok.com:@!cn,@ads
 domain:ads-twitter.com:@ads
 domain:ads-union.jd.com:@ads
 domain:ads-uo.api.leiniao.com:@ads
@@ -106,6 +108,7 @@ domain:ads.sber.ru:@ads
 domain:ads.service.kugou.com:@ads
 domain:ads.sina.com:@ads
 domain:ads.sohu.com:@ads
+domain:ads.tiktok.com:@!cn,@ads
 domain:ads.trafficjunky.net
 domain:ads.uc.cn:@ads
 domain:ads.union.jd.com:@ads
@@ -185,7 +188,6 @@ domain:analytics-data.io
 domain:analytics.163.com:@ads,@telemetry
 domain:analytics.cloud.unity3d.com:@ads,@telemetry
 domain:analytics.facebook.com:@ads
-domain:analytics.tiktok.com:@!cn,@ads
 domain:analytics.umetrip.com
 domain:analytics.vk.com:@ads
 domain:analytics.vpc.duolingo.com:@ads,@telemetry
@@ -209,7 +211,6 @@ domain:appmetrica.yandex.com:@ads,@telemetry
 domain:appmetrica.yandex.net:@ads,@telemetry
 domain:appmetrica.yandex.ru:@ads,@telemetry
 domain:appmetrica.yango.com:@ads,@telemetry
-domain:appsflyersdk.com
 domain:apptracer.ru:@ads,@telemetry
 domain:ar.umeng.com:@ads
 domain:ark.letv.com:@ads
@@ -299,7 +300,6 @@ domain:data.mistat.india.xiaomi.com:@ads,@telemetry
 domain:data.mistat.intl.xiaomi.com:@ads,@telemetry
 domain:data.mistat.rus.xiaomi.com:@ads,@telemetry
 domain:data.mistat.xiaomi.com:@ads,@telemetry
-domain:datayi.cn
 domain:dc.letv.com:@ads
 domain:decide.mixpanel.com
 domain:demdex.net:@ads
@@ -353,10 +353,7 @@ domain:g3.letv.com:@ads
 domain:gdt.qq.com:@ads
 domain:gdtimg.com:@ads
 domain:gemini.yahoo.com:@ads
-domain:getsentry.com
 domain:gia.jd.com:@ads
-domain:gio.ren
-domain:giocdn.com
 domain:gmossp-sp.jp:@ads
 domain:go2.global
 domain:google-analytics-cn.com:@ads
@@ -383,9 +380,6 @@ domain:googlevads-cn.com:@ads
 domain:gozendata.com
 domain:graph-fallback.instagram.com:@ads
 domain:graph.instagram.com:@ads
-domain:growin.cn
-domain:growingio.cn
-domain:growingio.com
 domain:gs.amplitude.com:@ads,@telemetry
 domain:gs.eu.amplitude.com:@ads,@telemetry
 domain:guanggaoad.youku.com:@ads
@@ -619,16 +613,9 @@ domain:sbeacon.sina.com.cn:@ads,@telemetry
 domain:sbermarketing.ru:@ads
 domain:sclick.baidu.com:@ads
 domain:sdkclick.mobile.sina.cn:@ads
-domain:segment.com:@ads
-domain:segment.io:@ads
-domain:segmenthub.com:@ads
-domain:segmentify.com:@ads
 domain:sensors.umetrip.com.cn
-domain:sentry-cdn.com
 domain:sentry.d.mi.com:@ads,@telemetry
 domain:sentry.d.xiaomi.net:@ads,@telemetry
-domain:sentry.dev
-domain:sentry.io
 domain:sentry.music.163.com:@ads,@telemetry
 domain:serving-sys.com:@ads
 domain:sf3-ttcdn-tos.pstatp.com:@ads
@@ -653,7 +640,6 @@ domain:ssp.api.tappx.com
 domain:stat.m.jd.com:@ads,@telemetry
 domain:stat.y.qq.com:@ads,@telemetry
 domain:stat.youku.com:@ads,@telemetry
-domain:static.hotjar.com
 domain:static.javhd.com
 domain:static.sensorsdata.cn
 domain:statis.api.3g.youku.com:@ads,@telemetry
@@ -763,6 +749,7 @@ full:adblogger.vk.com:@ads
 full:adblogger.vk.ru:@ads
 full:adeventtracker.spotify.com:@ads
 full:adfstat.yandex.ru:@ads
+full:ads-api.twitter.com:@ads
 full:ads-gate.wildberries.ru:@ads
 full:ads-img.mozilla.org:@ads
 full:ads-integration.rustore.ru:@ads

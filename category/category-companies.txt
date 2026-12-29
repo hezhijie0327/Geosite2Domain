@@ -839,6 +839,7 @@ domain:applexpo.net
 domain:applezh.com
 domain:applf.com
 domain:applfe.com
+domain:applicationinsights.azure.com:@telemetry
 domain:applicationinsights.io:@telemetry
 domain:applicationinsights.net:@telemetry
 domain:applle.com
@@ -1196,6 +1197,7 @@ domain:azurecosmosdb.info
 domain:azurecosmosdb.net
 domain:azurecr-test.cn:@cn
 domain:azurecr.cn:@cn
+domain:azurecr.io
 domain:azuredatabricks.net
 domain:azuredevopslaunch.com
 domain:azuredigitaltwin.com
@@ -3359,6 +3361,7 @@ domain:google-analytics.com:@ads
 domain:google-syndication.com
 domain:google.ad
 domain:google.ae
+domain:google.ai
 domain:google.al
 domain:google.am
 domain:google.as
@@ -4090,7 +4093,6 @@ domain:impactdesignhub.com
 domain:impermium.com
 domain:imstagram.com
 domain:imtagram.com
-domain:in.applicationinsights.azure.com:@telemetry
 domain:inbox.ru
 domain:indiaipad.com
 domain:infoq.jp
@@ -4157,6 +4159,7 @@ domain:instanttelegram.com
 domain:instaplayer.net
 domain:instastyle.tv
 domain:instgram.com
+domain:int-azure-api.net
 domain:intagram.com
 domain:intagrm.com
 domain:intc.com
@@ -6409,6 +6412,8 @@ domain:summitceo.ru
 domain:sun.com
 domain:sundanceignite2016.com
 domain:sundayready.com
+domain:suno.ai
+domain:suno.com
 domain:supersrv.de
 domain:support-uber.com
 domain:supportfacebook.com
@@ -6983,6 +6988,7 @@ domain:wifi-mx.com
 domain:wifiman.com
 domain:windows
 domain:windows-int.net
+domain:windows-ppe.net
 domain:windows.com
 domain:windows.net
 domain:windows.nl
@@ -7805,7 +7811,6 @@ full:cstat.apple.com:@cn
 full:cstat.cdn-apple.com:@cn
 full:ctldl.windowsupdate.com:@cn
 full:dartsearch-cn.net:@cn
-full:dc.applicationinsights.azure.com:@telemetry
 full:dc.services.visualstudio.com:@telemetry
 full:dc1-cert.ksn.kaspersky-labs.com:@cn
 full:dc1-file.ksn.kaspersky-labs.com:@cn
@@ -7815,6 +7820,7 @@ full:dc1.ksn.kaspersky-labs.com:@cn
 full:dd-cdn.origin-apple.com.akadns.net:@cn
 full:dejavu.apple.com:@cn
 full:developer.microsoft.com:@cn
+full:device-config.pcms.apple.com:@cn
 full:devimages-cdn.apple.com:@cn
 full:devstreaming-cdn.apple.com:@cn
 full:dg-meta.video.google.com:@cn
@@ -7995,7 +8001,6 @@ full:ksn-verdict-geo.kaspersky-labs.com:@cn
 full:ksn-verdict.geoksn.kaspersky.com:@cn
 full:lex.download.prss.microsoft.com:@cn
 full:lexuat.download.prss.microsoft.com:@cn
-full:live.applicationinsights.azure.com:@telemetry
 full:log.strm.yandex.ru:@ads,@telemetry
 full:maps.apple.com:@cn
 full:mbs.download.prss.microsoft.com:@cn
@@ -8263,5 +8268,6 @@ regexp:.+\.awsdns-[0-9][0-9]\.(co\.uk|com|net|org)$
 regexp:.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)$:@cn
 regexp:.+\.awsdns-cn-[0-9][a-e0-9]\.cn$:@cn
 regexp:^ewcdn[0-9]+\.nowe\.com$
+regexp:^productionresultssa\d+\.blob\.core\.windows\.net$
 regexp:^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.googlevideo\.com$:@cn
 regexp:^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.xn--ngstr-lra8j\.com$:@cn

@@ -11,6 +11,9 @@ domain:activity04.com
 domain:activity05.com
 domain:activitybyte.com
 domain:ad.toutiao.com:@ads
+domain:ads-api.tiktok.com:@!cn,@ads
+domain:ads-sg.tiktok.com:@!cn,@ads
+domain:ads.tiktok.com:@!cn,@ads
 domain:ai-guardrail.com
 domain:ai-guardrail.com.cn
 domain:ai-kaleidoscope.com
@@ -24,7 +27,8 @@ domain:ali-restore.net
 domain:amemv.cn
 domain:amemv.com
 domain:amemv.net
-domain:analytics.tiktok.com:@!cn,@ads
+domain:analytics-sg.tiktok.com:@!cn,@telemetry
+domain:analytics.tiktok.com:@!cn,@telemetry
 domain:anycross.com
 domain:api-building.fun
 domain:applogcdn.com:@telemetry
@@ -221,7 +225,9 @@ domain:cache4ever.com
 domain:cache666.com
 domain:capcut.cn
 domain:capcut.com:@!cn
+domain:capcutapi.com:@!cn
 domain:capcutcdn-us.com:@!cn
+domain:capcutstatic.com:@!cn
 domain:cdnbuild.com
 domain:cdnbuild.net
 domain:cdndns1.com
@@ -271,6 +277,7 @@ domain:dongchedi.com
 domain:dongchediapp.com
 domain:doubao-dev.com
 domain:doubao.com
+domain:doubao.link
 domain:doubaoapps.com
 domain:doubaocdn.com
 domain:doubo03.com

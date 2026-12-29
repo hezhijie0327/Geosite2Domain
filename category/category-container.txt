@@ -1,3 +1,4 @@
+domain:azurecr.cn:@cn
 domain:azurecr.io
 domain:docker.io
 domain:ecr.aws

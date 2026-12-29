@@ -20,8 +20,10 @@ domain:alog.umeng.com:@ads,@telemetry
 domain:alog.umengcloud.com:@ads,@telemetry
 domain:alogs.umeng.com:@ads,@telemetry
 domain:alogus.umeng.com:@ads,@telemetry
+domain:analytics-sg.tiktok.com:@!cn,@telemetry
 domain:analytics.163.com:@ads,@telemetry
 domain:analytics.cloud.unity3d.com:@ads,@telemetry
+domain:analytics.tiktok.com:@!cn,@telemetry
 domain:analytics.vpc.duolingo.com:@ads,@telemetry
 domain:api-secure.amplitude.com:@ads,@telemetry
 domain:api-secure.eu.amplitude.com:@ads,@telemetry
@@ -30,6 +32,7 @@ domain:api-sr.eu.amplitude.com:@ads,@telemetry
 domain:api.amplitude.com:@ads,@telemetry
 domain:api.eu.amplitude.com:@ads,@telemetry
 domain:api2.amplitude.com:@ads,@telemetry
+domain:applicationinsights.azure.com:@telemetry
 domain:applicationinsights.io:@telemetry
 domain:applicationinsights.net:@telemetry
 domain:applogcdn.com:@telemetry
@@ -37,6 +40,8 @@ domain:appmetrica.yandex.com:@ads,@telemetry
 domain:appmetrica.yandex.net:@ads,@telemetry
 domain:appmetrica.yandex.ru:@ads,@telemetry
 domain:appmetrica.yango.com:@ads,@telemetry
+domain:appsflyer.com
+domain:appsflyersdk.com
 domain:apptracer.ru:@ads,@telemetry
 domain:aria.ms:@telemetry
 domain:assistant-api.amplitude.com:@ads,@telemetry
@@ -51,6 +56,7 @@ domain:browser.events.data.msn.cn:@ads,@telemetry
 domain:browser.events.data.msn.com:@ads,@telemetry
 domain:btrace.qq.com:@ads,@telemetry
 domain:bugly.qq.com:@ads,@telemetry
+domain:bugsnag.com
 domain:c-adash.m.taobao.com:@ads,@telemetry
 domain:cafe.github.com:@telemetry
 domain:cdn.amplitude.com:@ads,@telemetry
@@ -71,6 +77,7 @@ domain:data.mistat.india.xiaomi.com:@ads,@telemetry
 domain:data.mistat.intl.xiaomi.com:@ads,@telemetry
 domain:data.mistat.rus.xiaomi.com:@ads,@telemetry
 domain:data.mistat.xiaomi.com:@ads,@telemetry
+domain:datayi.cn
 domain:dc-conf-o.api.leiniao.com:@telemetry
 domain:dc-conf-t.api.leiniao.com:@telemetry
 domain:dc-o.api.leiniao.com:@telemetry
@@ -84,15 +91,22 @@ domain:engagement-static.eu.amplitude.com:@ads,@telemetry
 domain:extlog.snssdk.com:@ads,@telemetry
 domain:fclog.baidu.com:@ads,@telemetry
 domain:flurry.com
+domain:freshmarketer.com
+domain:getsentry.com
+domain:gio.ren
+domain:giocdn.com
+domain:growin.cn
+domain:growingio.cn
+domain:growingio.com
 domain:gs.amplitude.com:@ads,@telemetry
 domain:gs.eu.amplitude.com:@ads,@telemetry
 domain:h-adashx.ut.ele.me:@ads,@telemetry
 domain:h-adashx.ut.taobao.com:@ads,@telemetry
 domain:h-adashx.ut.youku.com:@ads,@telemetry
 domain:h-adashx4yt.ut.taobao.com:@ads,@telemetry
+domain:hotjar.com
 domain:htrace.wetvinfo.com:@!cn,@ads,@telemetry
 domain:ifacelog.iqiyi.com:@ads,@telemetry
-domain:in.applicationinsights.azure.com:@telemetry
 domain:insights-collector.gog.com:@ads,@telemetry
 domain:lab.amplitude.com:@ads,@telemetry
 domain:lab.eu.amplitude.com:@ads,@telemetry
@@ -109,6 +123,7 @@ domain:logger.qmai.cn:@ads,@telemetry
 domain:logs.amap.com:@ads,@telemetry
 domain:logupdate.avlyun.sec.miui.com:@ads,@telemetry
 domain:lstat.youku.com:@ads,@telemetry
+domain:luckyorange.com
 domain:m-adash.m.taobao.com:@ads,@telemetry
 domain:mbdlog.iqiyi.com:@ads,@telemetry
 domain:mc.yandex.ru:@ads,@telemetry
@@ -121,6 +136,7 @@ domain:metrika.yandex.ru:@ads,@telemetry
 domain:mmstat.com:@telemetry
 domain:monitor.music.qq.com:@ads,@telemetry
 domain:monitor.uu.qq.com:@ads,@telemetry
+domain:mouseflow.com
 domain:mtrace.qq.com:@ads,@telemetry
 domain:nelreports.net:@ads,@telemetry
 domain:p-log.ykimg.com:@ads,@telemetry
@@ -140,8 +156,15 @@ domain:retcode.taobao.com:@ads,@telemetry
 domain:rmonitor.qq.com:@ads,@telemetry
 domain:s-adashx.ut.youku.com:@ads,@telemetry
 domain:sbeacon.sina.com.cn:@ads,@telemetry
+domain:segment.com:@ads
+domain:segment.io:@ads
+domain:segmenthub.com:@ads
+domain:segmentify.com:@ads
+domain:sentry-cdn.com
 domain:sentry.d.mi.com:@ads,@telemetry
 domain:sentry.d.xiaomi.net:@ads,@telemetry
+domain:sentry.dev
+domain:sentry.io
 domain:sentry.music.163.com:@ads,@telemetry
 domain:shuqistat.com:@telemetry
 domain:slog.sina.cn:@ads,@telemetry
@@ -181,7 +204,6 @@ full:browser-intake-datadoghq.com:@ads,@telemetry
 full:copilot-telemetry-service.githubusercontent.com:@telemetry
 full:copilot-telemetry.githubusercontent.com:@telemetry
 full:crashlyticsreports-pa.googleapis.com:@cn,@telemetry
-full:dc.applicationinsights.azure.com:@telemetry
 full:dc.services.visualstudio.com:@telemetry
 full:disney.my.sentry.io:@ads,@telemetry
 full:error-tracking.megamarket.tech:@ads,@telemetry
@@ -190,7 +212,6 @@ full:firebaselogging-pa.googleapis.com:@telemetry
 full:firebaselogging.googleapis.com:@telemetry
 full:incoming-telemetry.thunderbird.net:@telemetry
 full:incoming.telemetry.mozilla.org:@telemetry
-full:live.applicationinsights.azure.com:@telemetry
 full:log-sdk.gifshow.com:@ads,@telemetry
 full:log.strm.yandex.ru:@ads,@telemetry
 full:log3-applog-hl.fqnovel.com:@ads,@telemetry
@@ -235,6 +256,8 @@ full:stats.dev.telega.info:@ads,@telemetry
 full:stats.rustore.ru:@ads,@telemetry
 full:stats.telega.info:@ads,@telemetry
 full:stats.vk-portal.net:@ads,@telemetry
+full:stats.wordpress.com:@telemetry
+full:stats.wp.com:@telemetry
 full:tracing-http.megamarket.tech:@ads,@telemetry
 full:update.crashlytics.com:@cn,@telemetry
 full:web-analytics.wildberries.ru:@ads,@telemetry

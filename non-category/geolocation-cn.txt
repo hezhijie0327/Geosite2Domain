@@ -666,6 +666,7 @@ domain:aihst8.com
 domain:aihuishou.com
 domain:aiketour.com
 domain:aiops.com
+domain:aipage.cn
 domain:aipage.com
 domain:aipai.com
 domain:aiqicha.cn
@@ -798,6 +799,12 @@ domain:allday.work
 domain:allflow.cn
 domain:allhistory.com
 domain:alloyteam.com
+domain:allsaints.group
+domain:allsaints.site
+domain:allsaints.tv
+domain:allsaintsapp.cn
+domain:allsaintsm.com
+domain:allsaintsmusic.com
 domain:allwinnertech.com
 domain:allyes.com
 domain:alog.umeng.com:@ads,@telemetry
@@ -921,6 +928,11 @@ domain:asklib.com
 domain:asklink.com
 domain:asktug.com
 domain:asmlink.cn
+domain:asofme.cn
+domain:asofme.com
+domain:asofone.cn
+domain:asofone.com
+domain:asofone.xyz
 domain:aspect-upush.umeng.com:@ads
 domain:assp.sohu.com:@ads
 domain:astral-vector.com
@@ -1000,6 +1012,7 @@ domain:baidufree.com
 domain:baidupan.com
 domain:baidupcs.com
 domain:baidustatic.com
+domain:baiduyijian.com
 domain:baiduyuncdn.cn
 domain:baiduyuncdn.com
 domain:baiduyuncdn.net
@@ -1067,6 +1080,7 @@ domain:bce-cdn.cn
 domain:bce-cdn.com
 domain:bce-cdn.net
 domain:bcebos.com
+domain:bcehost.com
 domain:bcelive.com
 domain:bcfmglobal.com
 domain:bcvbw.com
@@ -1545,6 +1559,7 @@ domain:cczq.com
 domain:cczq.net
 domain:cd120.com
 domain:cd120.info
+domain:cddyjy.com
 domain:cdkeynogap.com
 domain:cdn-go.cn
 domain:cdn20.com
@@ -1723,6 +1738,7 @@ domain:cg3da.com
 domain:cgames.com
 domain:cgbchina.com.cn
 domain:cgigc.com.cn
+domain:cgsan.com
 domain:cgws.com
 domain:cgyouxi.com
 domain:ch.com
@@ -2068,6 +2084,7 @@ domain:cmpay.com
 domain:cmread.com
 domain:cmvideo.cn
 domain:cn-beijing.aliyuncs.com
+domain:cn-beijing.maas.aliyuncs.com
 domain:cn-chengdu.aliyuncs.com
 domain:cn-guangzhou.aliyuncs.com
 domain:cn-hangzhou.aliyuncs.com
@@ -2332,6 +2349,7 @@ domain:cyctapp.com
 domain:cydiabc.top
 domain:cyol.com
 domain:cyol.net
+domain:cysuo.com
 domain:cyts.com
 domain:cytxl.com.cn
 domain:cyzone.cn
@@ -2372,6 +2390,7 @@ domain:daogou.ai
 domain:daojia.com
 domain:daotudashi.com
 domain:daovoice.io
+domain:dashscope.aliyuncs.com
 domain:data.mistat.india.xiaomi.com:@ads,@telemetry
 domain:data.mistat.intl.xiaomi.com:@ads,@telemetry
 domain:data.mistat.rus.xiaomi.com:@ads,@telemetry
@@ -2623,6 +2642,7 @@ domain:douban.fm
 domain:doubanio.com
 domain:doubao-dev.com
 domain:doubao.com
+domain:doubao.link
 domain:doubaoapps.com
 domain:doubaocdn.com
 domain:doubo03.com
@@ -4511,6 +4531,7 @@ domain:kcbebank.com
 domain:kcdnvip.com
 domain:kcttpa.com
 domain:kd100.com
+domain:kdgalaxy.com
 domain:kdocs.cn
 domain:kdslife.com
 domain:ke.com
@@ -5214,6 +5235,7 @@ domain:mingxuan.store
 domain:mingyuanfund.com
 domain:mingyuanyun.com
 domain:minhangshi.com
+domain:minimax.cn
 domain:minimaxi.com
 domain:minitiao.com
 domain:mioffice.cn
@@ -5266,6 +5288,7 @@ domain:modelarts-infer.com
 domain:modelarts-maas.cn
 domain:modelarts-maas.com
 domain:modelers.cn
+domain:modelscope.cn
 domain:modernjs.cn
 domain:modex.com.cn
 domain:moedu.com
@@ -5923,6 +5946,7 @@ domain:qiantucdn.com
 domain:qianuni.com
 domain:qianwen.com
 domain:qianwenai.com
+domain:qianwenaiapi.com
 domain:qianxin.com
 domain:qianxincdn.com
 domain:qianxuecloud.com
@@ -6379,6 +6403,7 @@ domain:shzq.com
 domain:si12333.cn
 domain:sichuanair.com
 domain:sifou.com
+domain:siliconflow.cn
 domain:simei8.com
 domain:simuwang.com
 domain:sina
@@ -6812,6 +6837,7 @@ domain:tencentcloud.com
 domain:tencentcloudapi.com
 domain:tencentcloudclub.com
 domain:tencentcloudcr.com
+domain:tencentcloudmaas.com
 domain:tencentcloudmarket.com
 domain:tencentcloudns.com
 domain:tencentcloudsec.com
@@ -6830,6 +6856,7 @@ domain:tencenteiam.com
 domain:tencentelasticsearch.com
 domain:tencentid.com
 domain:tencentidentity.com
+domain:tencentmaas.com
 domain:tencentmiying.com
 domain:tencentmusic.com
 domain:tencentproxy.com
@@ -8092,6 +8119,7 @@ domain:yinhang123.net
 domain:yinxiang.com
 domain:yinyuetai.com
 domain:yinzhaowang.com
+domain:yiqiaigc.com
 domain:yiqianbao.com
 domain:yiqifa.com
 domain:yiqifa.org
@@ -8466,6 +8494,7 @@ domain:zjol.com.cn
 domain:zjshulong.com
 domain:zjstv.com
 domain:zjxhedu.com
+domain:zjxingyun.xin
 domain:zjytxd.cn
 domain:zjytxp.cn
 domain:zjzs.net

@@ -678,6 +678,11 @@ domain:allawntech.com
 domain:allday.work
 domain:allhistory.com
 domain:alloyteam.com
+domain:allsaints.group
+domain:allsaints.site
+domain:allsaints.tv
+domain:allsaintsm.com
+domain:allsaintsmusic.com
 domain:allwinnertech.com
 domain:allyes.com
 domain:alog.umeng.com:@ads,@telemetry
@@ -779,6 +784,9 @@ domain:askdiandian.com
 domain:asklib.com
 domain:asklink.com
 domain:asktug.com
+domain:asofme.com
+domain:asofone.com
+domain:asofone.xyz
 domain:aspect-upush.umeng.com:@ads
 domain:assp.sohu.com:@ads
 domain:astral-vector.com
@@ -844,6 +852,7 @@ domain:baidufree.com
 domain:baidupan.com
 domain:baidupcs.com
 domain:baidustatic.com
+domain:baiduyijian.com
 domain:baiduyuncdn.com
 domain:baiduyuncdn.net
 domain:baifae.com
@@ -895,6 +904,7 @@ domain:bblmw.com
 domain:bce-cdn.com
 domain:bce-cdn.net
 domain:bcebos.com
+domain:bcehost.com
 domain:bcelive.com
 domain:bcfmglobal.com
 domain:bcvbw.com
@@ -1268,6 +1278,7 @@ domain:cczq.com
 domain:cczq.net
 domain:cd120.com
 domain:cd120.info
+domain:cddyjy.com
 domain:cdkeynogap.com
 domain:cdn20.com
 domain:cdn30.org
@@ -1371,6 +1382,7 @@ domain:cfund108.com
 domain:cfzq.com
 domain:cg3da.com
 domain:cgames.com
+domain:cgsan.com
 domain:cgws.com
 domain:cgyouxi.com
 domain:ch.com
@@ -1646,6 +1658,7 @@ domain:cmpay.com
 domain:cmread.com
 domain:cn
 domain:cn-beijing.aliyuncs.com
+domain:cn-beijing.maas.aliyuncs.com
 domain:cn-chengdu.aliyuncs.com
 domain:cn-guangzhou.aliyuncs.com
 domain:cn-hangzhou.aliyuncs.com
@@ -1820,6 +1833,7 @@ domain:cyctapp.com
 domain:cydiabc.top
 domain:cyol.com
 domain:cyol.net
+domain:cysuo.com
 domain:cyts.com
 domain:cztv.com
 domain:cztvcdn.com
@@ -1854,6 +1868,7 @@ domain:daogou.ai
 domain:daojia.com
 domain:daotudashi.com
 domain:daovoice.io
+domain:dashscope.aliyuncs.com
 domain:data.mistat.india.xiaomi.com:@ads,@telemetry
 domain:data.mistat.intl.xiaomi.com:@ads,@telemetry
 domain:data.mistat.rus.xiaomi.com:@ads,@telemetry
@@ -2050,6 +2065,7 @@ domain:douban.fm
 domain:doubanio.com
 domain:doubao-dev.com
 domain:doubao.com
+domain:doubao.link
 domain:doubaoapps.com
 domain:doubaocdn.com
 domain:doubo03.com
@@ -3569,6 +3585,7 @@ domain:kcbebank.com
 domain:kcdnvip.com
 domain:kcttpa.com
 domain:kd100.com
+domain:kdgalaxy.com
 domain:kdslife.com
 domain:ke.com
 domain:keboyunxiao.com
@@ -4702,6 +4719,7 @@ domain:qiantucdn.com
 domain:qianuni.com
 domain:qianwen.com
 domain:qianwenai.com
+domain:qianwenaiapi.com
 domain:qianxin.com
 domain:qianxincdn.com
 domain:qianxuecloud.com
@@ -5389,6 +5407,7 @@ domain:tencentcloud.com
 domain:tencentcloudapi.com
 domain:tencentcloudclub.com
 domain:tencentcloudcr.com
+domain:tencentcloudmaas.com
 domain:tencentcloudmarket.com
 domain:tencentcloudns.com
 domain:tencentcloudsec.com
@@ -5404,6 +5423,7 @@ domain:tencenteiam.com
 domain:tencentelasticsearch.com
 domain:tencentid.com
 domain:tencentidentity.com
+domain:tencentmaas.com
 domain:tencentmiying.com
 domain:tencentmusic.com
 domain:tencentproxy.com
@@ -6450,6 +6470,7 @@ domain:yinhang123.net
 domain:yinxiang.com
 domain:yinyuetai.com
 domain:yinzhaowang.com
+domain:yiqiaigc.com
 domain:yiqianbao.com
 domain:yiqifa.com
 domain:yiqifa.org
@@ -6748,6 +6769,7 @@ domain:zjjslawyer.com
 domain:zjshulong.com
 domain:zjstv.com
 domain:zjxhedu.com
+domain:zjxingyun.xin
 domain:zjzs.net
 domain:zjzsa.com
 domain:zllinks.com

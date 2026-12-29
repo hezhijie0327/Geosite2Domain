@@ -168,6 +168,7 @@ domain:mexc.co
 domain:mexc.com
 domain:mexcsensors.com
 domain:mytokenapi.com
+domain:nano.org
 domain:nexo.com
 domain:nexo.io
 domain:nftstatic.com

@@ -1,3 +1,6 @@
+domain:ads-api.tiktok.com:@!cn,@ads
+domain:ads-sg.tiktok.com:@!cn,@ads
+domain:ads.tiktok.com:@!cn,@ads
 domain:ae-ad-1.myhuaweicloud.com:@!cn
 domain:ae-rus.net:@!cn
 domain:aedns.ru:@!cn
@@ -54,7 +57,8 @@ domain:aliexpress.ru:@!cn
 domain:alihealth.hk:@!cn
 domain:alipay.hk:@!cn
 domain:alipaymo.com:@!cn
-domain:analytics.tiktok.com:@!cn,@ads
+domain:analytics-sg.tiktok.com:@!cn,@telemetry
+domain:analytics.tiktok.com:@!cn,@telemetry
 domain:anker-in.com:@!cn
 domain:anker.com:@!cn
 domain:ankersolix.com:@!cn
@@ -119,7 +123,9 @@ domain:c.mi.com:@!cn
 domain:ca-east-201.myhuaweicloud.com:@!cn
 domain:ca.file.myqcloud.com:@!cn
 domain:capcut.com:@!cn
+domain:capcutapi.com:@!cn
 domain:capcutcdn-us.com:@!cn
+domain:capcutstatic.com:@!cn
 domain:ccbintl.com.hk:@!cn
 domain:ccbseoul.com:@!cn
 domain:chinatelecomglobal.com:@!cn

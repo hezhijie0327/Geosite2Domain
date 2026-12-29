@@ -284,6 +284,7 @@ domain:tencentcloud-aiot.com
 domain:tencentcloudapi.com
 domain:tencentcloudclub.com
 domain:tencentcloudcr.com
+domain:tencentcloudmaas.com
 domain:tencentcloudmarket.com
 domain:tencentcloudns.com
 domain:tencentcloudsec.com
@@ -302,6 +303,7 @@ domain:tencenteiam.com
 domain:tencentelasticsearch.com
 domain:tencentid.com
 domain:tencentidentity.com
+domain:tencentmaas.com
 domain:tencentproxy.com
 domain:tencentrio.com
 domain:tencenttid.com

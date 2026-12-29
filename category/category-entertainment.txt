@@ -53,7 +53,10 @@ domain:activematter.game
 domain:activision.com
 domain:activisionblizzard.com
 domain:activisionblizzardmedia.com
+domain:ads-api.tiktok.com:@!cn,@ads
 domain:ads-pixiv.net:@ads
+domain:ads-sg.tiktok.com:@!cn,@ads
+domain:ads.tiktok.com:@!cn,@ads
 domain:ads.youtube.com:@ads
 domain:adventuresbydisney.com
 domain:adx.promo
@@ -82,7 +85,8 @@ domain:amebaowndme.com
 domain:ameblo.jp
 domain:amediateka.ru
 domain:amiibo.com
-domain:analytics.tiktok.com:@!cn,@ads
+domain:analytics-sg.tiktok.com:@!cn,@telemetry
+domain:analytics.tiktok.com:@!cn,@telemetry
 domain:angelbeats.jp
 domain:anigema.jp
 domain:animedao-tv.com
@@ -1414,6 +1418,7 @@ domain:starfox.com
 domain:stargazer-games.com
 domain:starott.com
 domain:starplus.com
+domain:starrails.com
 domain:start.ru
 domain:starwars.com
 domain:starwarsbattlefront.com
@@ -1455,6 +1460,8 @@ domain:stellasora.global
 domain:stellasora.jp
 domain:streamingdisney.net
 domain:subscene.com
+domain:suno.ai
+domain:suno.com
 domain:supercell.com
 domain:supercell.net
 domain:supercellcreators.com

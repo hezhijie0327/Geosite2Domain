@@ -26,4 +26,5 @@ domain:twvid.com
 domain:vine.co
 domain:x.ai
 domain:x.com
+full:ads-api.twitter.com:@ads
 full:o30969.ingest.us.sentry.io:@ads,@telemetry

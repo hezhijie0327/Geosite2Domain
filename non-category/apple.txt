@@ -1495,6 +1495,7 @@ full:cstat.apple.com:@cn
 full:cstat.cdn-apple.com:@cn
 full:dd-cdn.origin-apple.com.akadns.net:@cn
 full:dejavu.apple.com:@cn
+full:device-config.pcms.apple.com:@cn
 full:devimages-cdn.apple.com:@cn
 full:devstreaming-cdn.apple.com:@cn
 full:discussionschinese.apple.com:@cn

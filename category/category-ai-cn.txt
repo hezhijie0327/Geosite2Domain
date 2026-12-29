@@ -11,6 +11,7 @@ domain:bigmodel.cn
 domain:building.fun
 domain:butterfly-static.cn
 domain:butterflyai.cn
+domain:chat.baidu.com
 domain:chatglm.cn
 domain:chatterfly.cn
 domain:chatterfly.tencent.com
@@ -39,6 +40,7 @@ domain:deepseeksvc.com
 domain:diandianlife.top
 domain:doubao-dev.com
 domain:doubao.com
+domain:doubao.link
 domain:doubaoapps.com
 domain:doubaocdn.com
 domain:doudou.com
@@ -81,7 +83,9 @@ domain:miaoda.cn
 domain:miaoyanai.com
 domain:mimo.mi.com
 domain:mimo.xiaomi.com
+domain:minimax.cn
 domain:minimaxi.com
+domain:modelscope.cn
 domain:moonshot.cn
 domain:myparallelstory.com
 domain:n.cn
@@ -95,6 +99,7 @@ domain:pixeldance.com
 domain:qianwen.aliyun.com
 domain:qianwen.com
 domain:qianwenai.com
+domain:qianwenaiapi.com
 domain:rwkv.cn
 domain:rwkv.com
 domain:safeskill.cn
@@ -105,6 +110,7 @@ domain:sensefoundry.cn
 domain:sensenova.cn
 domain:sensetime.com
 domain:shunjing.xin
+domain:siliconflow.cn
 domain:skillhub.cn
 domain:sleeplesshorizon.cn
 domain:stepfun.com
@@ -127,6 +133,7 @@ domain:xiaomimimo.com
 domain:xiezuocat.com
 domain:xinghuo.xfyun.cn
 domain:xingyeai.com
+domain:yiyan.baidu.com
 domain:yoma.cn
 domain:yuanbao.tencent.com
 domain:yuanqi.tencent.com

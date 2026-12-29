@@ -5,6 +5,7 @@ domain:aadrm.cn:@cn
 domain:aadrm.com
 domain:aggresmart.com:@cn
 domain:apihub-internal.cn:@cn
+domain:applicationinsights.azure.com:@telemetry
 domain:appserviceenvironment.cn:@cn
 domain:azchcdna.com:@cn
 domain:azchcdnb.com:@cn
@@ -72,6 +73,7 @@ domain:azurecosmosdb.info
 domain:azurecosmosdb.net
 domain:azurecr-test.cn:@cn
 domain:azurecr.cn:@cn
+domain:azurecr.io
 domain:azuredatabricks.net
 domain:azuredevopslaunch.com
 domain:azuredigitaltwin.com
@@ -114,7 +116,7 @@ domain:cosmosdb.net
 domain:devopsms.com
 domain:gotcosmos.com
 domain:hdinsightservices.cn:@cn
-domain:in.applicationinsights.azure.com:@telemetry
+domain:int-azure-api.net
 domain:management-azure-devices-int.net
 domain:management-azure-devices-provisioning.cn:@cn
 domain:management-azure-devices.cn:@cn
@@ -150,5 +152,3 @@ domain:windowsazure.com
 domain:windowsazurestatus.cn:@cn
 full:azure.microsoft.com
 full:azuremarketplace.microsoft.com
-full:dc.applicationinsights.azure.com:@telemetry
-full:live.applicationinsights.azure.com:@telemetry

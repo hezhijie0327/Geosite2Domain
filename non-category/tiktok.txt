@@ -1,4 +1,8 @@
-domain:analytics.tiktok.com:@!cn,@ads
+domain:ads-api.tiktok.com:@!cn,@ads
+domain:ads-sg.tiktok.com:@!cn,@ads
+domain:ads.tiktok.com:@!cn,@ads
+domain:analytics-sg.tiktok.com:@!cn,@telemetry
+domain:analytics.tiktok.com:@!cn,@telemetry
 domain:bytedapm.com:@!cn
 domain:muscdn.com:@!cn
 domain:musical.ly:@!cn

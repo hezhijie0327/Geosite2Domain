@@ -20,6 +20,7 @@ domain:mihoyogift.com
 domain:mihoyomall.com
 domain:miyoushe.com
 domain:n0vadesktop.com
+domain:starrails.com
 domain:themisweeps.com
 domain:yuanshen.com
 domain:zenlesszonezero.com

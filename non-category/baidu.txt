@@ -3,6 +3,7 @@ domain:adscdn.baidu.com:@ads
 domain:adx.xiaodutv.com:@ads
 domain:afd.baidu.com:@ads
 domain:afdconf.baidu.com:@ads
+domain:aipage.cn
 domain:aipage.com
 domain:antpcdn.com
 domain:apollo.auto
@@ -19,6 +20,7 @@ domain:baidubcr.com
 domain:baiducontent.com
 domain:baidupcs.com
 domain:baidustatic.com
+domain:baiduyijian.com
 domain:baiduyuncdn.cn
 domain:baiduyuncdn.com
 domain:baiduyuncdn.net
@@ -29,6 +31,7 @@ domain:bce-cdn.cn
 domain:bce-cdn.com
 domain:bce-cdn.net
 domain:bcebos.com
+domain:bcehost.com
 domain:bcelive.com
 domain:bdcloudapi.com
 domain:bdimg.com
@@ -50,6 +53,7 @@ domain:cpro.baidu.com:@ads
 domain:cpro.baidustatic.com:@ads
 domain:cpu.baidu.com:@ads
 domain:cstm.baidu.com:@ads
+domain:cysuo.com
 domain:dlnel.com
 domain:dlnel.org
 domain:drmcmm.baidu.com:@ads

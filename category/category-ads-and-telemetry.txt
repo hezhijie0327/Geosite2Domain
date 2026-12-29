@@ -81,8 +81,10 @@ domain:adpm.app.qq.com:@ads
 domain:ads-api-o.api.leiniao.com:@ads
 domain:ads-api-t.my7v.com:@ads
 domain:ads-api.duolingo.com:@ads
+domain:ads-api.tiktok.com:@!cn,@ads
 domain:ads-o.res.leiniao.com:@ads
 domain:ads-pixiv.net:@ads
+domain:ads-sg.tiktok.com:@!cn,@ads
 domain:ads-twitter.com:@ads
 domain:ads-union.jd.com:@ads
 domain:ads-uo.api.leiniao.com:@ads
@@ -95,6 +97,7 @@ domain:ads.sber.ru:@ads
 domain:ads.service.kugou.com:@ads
 domain:ads.sina.com:@ads
 domain:ads.sohu.com:@ads
+domain:ads.tiktok.com:@!cn,@ads
 domain:ads.trafficjunky.net
 domain:ads.uc.cn:@ads
 domain:ads.union.jd.com:@ads
@@ -170,10 +173,11 @@ domain:amazon-adsystem.com:@ads
 domain:an.yandex.ru:@ads
 domain:analytics-alv.google.com:@ads
 domain:analytics-data.io
+domain:analytics-sg.tiktok.com:@!cn,@telemetry
 domain:analytics.163.com:@ads,@telemetry
 domain:analytics.cloud.unity3d.com:@ads,@telemetry
 domain:analytics.facebook.com:@ads
-domain:analytics.tiktok.com:@!cn,@ads
+domain:analytics.tiktok.com:@!cn,@telemetry
 domain:analytics.umetrip.com
 domain:analytics.vk.com:@ads
 domain:analytics.vpc.duolingo.com:@ads,@telemetry
@@ -191,6 +195,7 @@ domain:app-analytics-services.com:@ads
 domain:app-measurement-cn.com:@ads
 domain:app-measurement.com:@ads
 domain:apple.www.letv.com:@ads
+domain:applicationinsights.azure.com:@telemetry
 domain:applicationinsights.io:@telemetry
 domain:applicationinsights.net:@telemetry
 domain:applogcdn.com:@telemetry
@@ -200,6 +205,7 @@ domain:appmetrica.yandex.com:@ads,@telemetry
 domain:appmetrica.yandex.net:@ads,@telemetry
 domain:appmetrica.yandex.ru:@ads,@telemetry
 domain:appmetrica.yango.com:@ads,@telemetry
+domain:appsflyer.com
 domain:appsflyersdk.com
 domain:apptracer.ru:@ads,@telemetry
 domain:ar.umeng.com:@ads
@@ -234,6 +240,7 @@ domain:browser.events.data.msn.com:@ads,@telemetry
 domain:bs.yandex.ru:@ads
 domain:btrace.qq.com:@ads,@telemetry
 domain:bugly.qq.com:@ads,@telemetry
+domain:bugsnag.com
 domain:byteadverts.com:@ads
 domain:bzclk.baidu.com:@ads
 domain:c-adash.m.taobao.com:@ads,@telemetry
@@ -291,6 +298,7 @@ domain:data.mistat.india.xiaomi.com:@ads,@telemetry
 domain:data.mistat.intl.xiaomi.com:@ads,@telemetry
 domain:data.mistat.rus.xiaomi.com:@ads,@telemetry
 domain:data.mistat.xiaomi.com:@ads,@telemetry
+domain:datayi.cn
 domain:dc-conf-o.api.leiniao.com:@telemetry
 domain:dc-conf-t.api.leiniao.com:@telemetry
 domain:dc-o.api.leiniao.com:@telemetry
@@ -343,6 +351,7 @@ domain:flurry.com
 domain:fourier.taobao.com:@ads
 domain:fout.jp:@ads
 domain:fpb.sohu.com:@ads
+domain:freshmarketer.com
 domain:g.163.com:@ads
 domain:g.click.taobao.com:@ads
 domain:g.mindbox.ru:@ads
@@ -351,7 +360,10 @@ domain:g3.letv.com:@ads
 domain:gdt.qq.com:@ads
 domain:gdtimg.com:@ads
 domain:gemini.yahoo.com:@ads
+domain:getsentry.com
 domain:gia.jd.com:@ads
+domain:gio.ren
+domain:giocdn.com
 domain:gmossp-sp.jp:@ads
 domain:go2.global
 domain:google-analytics-cn.com:@ads
@@ -378,6 +390,9 @@ domain:googlevads-cn.com:@ads
 domain:gozendata.com
 domain:graph-fallback.instagram.com:@ads
 domain:graph.instagram.com:@ads
+domain:growin.cn
+domain:growingio.cn
+domain:growingio.com
 domain:gs.amplitude.com:@ads,@telemetry
 domain:gs.eu.amplitude.com:@ads,@telemetry
 domain:guanggaoad.youku.com:@ads
@@ -391,6 +406,7 @@ domain:h2tcbox.baidu.com:@ads
 domain:hao123union.baidu.com:@ads
 domain:hm.baidu.com:@ads
 domain:hmma.baidu.com:@ads
+domain:hotjar.com
 domain:hq-tracking.qq.com:@ads
 domain:htrace.wetvinfo.com:@!cn,@ads,@telemetry
 domain:hubcloud.com.cn
@@ -414,7 +430,6 @@ domain:imglnkd.com
 domain:imgstat.baidu.com:@ads
 domain:imp.go.sohu.com:@ads
 domain:impact-ad.jp:@ads
-domain:in.applicationinsights.azure.com:@telemetry
 domain:inner-active.mobi
 domain:innovid.com
 domain:insights-collector.gog.com:@ads,@telemetry
@@ -462,6 +477,7 @@ domain:lqc006.com
 domain:lstat.youku.com:@ads,@telemetry
 domain:lu.sogou.com:@ads
 domain:lu.sogoucdn.com:@ads
+domain:luckyorange.com
 domain:m-adash.m.taobao.com:@ads,@telemetry
 domain:m.aty.sohu.com:@ads
 domain:mail-ads.google.com:@ads
@@ -499,6 +515,7 @@ domain:monitor.music.qq.com:@ads,@telemetry
 domain:monitor.uu.qq.com:@ads,@telemetry
 domain:mopub.com
 domain:mountain.zhidao.baidu.com:@ads
+domain:mouseflow.com
 domain:mpush.qq.com:@ads
 domain:ms.dzen.ru:@ads
 domain:ms.vk.com:@ads
@@ -602,9 +619,16 @@ domain:sbeacon.sina.com.cn:@ads,@telemetry
 domain:sbermarketing.ru:@ads
 domain:sclick.baidu.com:@ads
 domain:sdkclick.mobile.sina.cn:@ads
+domain:segment.com:@ads
+domain:segment.io:@ads
+domain:segmenthub.com:@ads
+domain:segmentify.com:@ads
 domain:sensors.umetrip.com.cn
+domain:sentry-cdn.com
 domain:sentry.d.mi.com:@ads,@telemetry
 domain:sentry.d.xiaomi.net:@ads,@telemetry
+domain:sentry.dev
+domain:sentry.io
 domain:sentry.music.163.com:@ads,@telemetry
 domain:serving-sys.com:@ads
 domain:sf3-ttcdn-tos.pstatp.com:@ads
@@ -626,7 +650,6 @@ domain:ssp.api.tappx.com
 domain:stat.m.jd.com:@ads,@telemetry
 domain:stat.y.qq.com:@ads,@telemetry
 domain:stat.youku.com:@ads,@telemetry
-domain:static.hotjar.com
 domain:static.javhd.com
 domain:static.sensorsdata.cn
 domain:statis.api.3g.youku.com:@ads,@telemetry
@@ -732,6 +755,7 @@ full:adblogger.vk.com:@ads
 full:adblogger.vk.ru:@ads
 full:adeventtracker.spotify.com:@ads
 full:adfstat.yandex.ru:@ads
+full:ads-api.twitter.com:@ads
 full:ads-gate.wildberries.ru:@ads
 full:ads-img.mozilla.org:@ads
 full:ads-integration.rustore.ru:@ads
@@ -805,7 +829,6 @@ full:click.rustore.ru:@ads
 full:copilot-telemetry-service.githubusercontent.com:@telemetry
 full:copilot-telemetry.githubusercontent.com:@telemetry
 full:crashlyticsreports-pa.googleapis.com:@cn,@telemetry
-full:dc.applicationinsights.azure.com:@telemetry
 full:dc.services.visualstudio.com:@telemetry
 full:disney.my.sentry.io:@ads,@telemetry
 full:error-tracking.megamarket.tech:@ads,@telemetry
@@ -816,7 +839,6 @@ full:google-analytics-suite.ozon.ru:@ads
 full:incoming-telemetry.thunderbird.net:@telemetry
 full:incoming.telemetry.mozilla.org:@telemetry
 full:informer.yandex.ru:@ads
-full:live.applicationinsights.azure.com:@telemetry
 full:log-sdk.gifshow.com:@ads,@telemetry
 full:log.strm.yandex.ru:@ads,@telemetry
 full:log3-applog-hl.fqnovel.com:@ads,@telemetry
@@ -881,6 +903,8 @@ full:stats.dev.telega.info:@ads,@telemetry
 full:stats.rustore.ru:@ads,@telemetry
 full:stats.telega.info:@ads,@telemetry
 full:stats.vk-portal.net:@ads,@telemetry
+full:stats.wordpress.com:@telemetry
+full:stats.wp.com:@telemetry
 full:t.mail.ru:@ads
 full:target.vk.com:@ads
 full:top-staging.mail.ru:@ads

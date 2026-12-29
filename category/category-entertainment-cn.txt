@@ -118,6 +118,12 @@ domain:ali213.net
 domain:aligames.com
 domain:aliwx.com.cn
 domain:aliwx.net
+domain:allsaints.group
+domain:allsaints.site
+domain:allsaints.tv
+domain:allsaintsapp.cn
+domain:allsaintsm.com
+domain:allsaintsmusic.com
 domain:amemv.cn
 domain:amemv.com
 domain:amemv.net
@@ -133,6 +139,11 @@ domain:arcaea.cn
 domain:ark.letv.com:@ads
 domain:arknights.com
 domain:arknights.com.cn
+domain:asofme.cn
+domain:asofme.com
+domain:asofone.cn
+domain:asofone.com
+domain:asofone.xyz
 domain:astral-vector.com
 domain:atianqi.com
 domain:atm.youku.com:@ads

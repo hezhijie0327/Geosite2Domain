@@ -848,9 +848,12 @@ domain:adorevids.com
 domain:adporn.cc
 domain:adpornu.xyz
 domain:ads-api.duolingo.com:@ads
+domain:ads-api.tiktok.com:@!cn,@ads
 domain:ads-pixiv.net:@ads
+domain:ads-sg.tiktok.com:@!cn,@ads
 domain:ads-twitter.com:@ads
 domain:ads.sber.ru:@ads
+domain:ads.tiktok.com:@!cn,@ads
 domain:ads.viqeo.tv:@ads
 domain:ads.yahoo.com:@ads
 domain:ads.yandex.ru:@ads
@@ -1318,6 +1321,7 @@ domain:alienware.ro
 domain:alienware.se
 domain:alienware.us
 domain:alive-project.com
+domain:alive.bar
 domain:aliveipc.com
 domain:aliveitsm.com
 domain:aliveprofiler.com
@@ -1648,9 +1652,10 @@ domain:analscreen.com
 domain:analtime.org
 domain:analvids.com
 domain:analytics-alv.google.com:@ads
+domain:analytics-sg.tiktok.com:@!cn,@telemetry
 domain:analytics.cloud.unity3d.com:@ads,@telemetry
 domain:analytics.facebook.com:@ads
-domain:analytics.tiktok.com:@!cn,@ads
+domain:analytics.tiktok.com:@!cn,@telemetry
 domain:analytics.vk.com:@ads
 domain:analytics.vpc.duolingo.com:@ads,@telemetry
 domain:analytictech.com
@@ -2148,6 +2153,7 @@ domain:applexpo.net
 domain:applezh.com
 domain:applf.com
 domain:applfe.com
+domain:applicationinsights.azure.com:@telemetry
 domain:applicationinsights.io:@telemetry
 domain:applicationinsights.net:@telemetry
 domain:applle.com
@@ -9555,6 +9561,7 @@ domain:google-analytics.com:@ads
 domain:google-syndication.com
 domain:google.ad
 domain:google.ae
+domain:google.ai
 domain:google.al
 domain:google.am
 domain:google.as
@@ -11412,7 +11419,6 @@ domain:imtagram.com
 domain:imtintl.com
 domain:imzog.com
 domain:in-bank.ru
-domain:in.applicationinsights.azure.com:@telemetry
 domain:inaporn.com
 domain:inasian.club
 domain:inbox.ru
@@ -11561,6 +11567,7 @@ domain:instawank.com
 domain:instgram.com
 domain:instituteofwar.org
 domain:insuyo.xyz
+domain:int-azure-api.net
 domain:intagram.com
 domain:intagrm.com
 domain:intc.com
@@ -15110,6 +15117,7 @@ domain:namemybeats.com
 domain:namethatporn.com
 domain:namethatpornad.com
 domain:nan-net.com
+domain:nano.org
 domain:nantobank.co.jp
 domain:naoconto.com
 domain:napiszex.com
@@ -19856,6 +19864,7 @@ domain:starlink.com
 domain:starott.com
 domain:starp2p.com
 domain:starplus.com
+domain:starrails.com
 domain:starship-ent.com
 domain:starsze.icu
 domain:start.com
@@ -21385,6 +21394,7 @@ domain:usocial.pro
 domain:usvimosquito.com
 domain:usvimosquitoproject.com
 domain:utdstc.com
+domain:utopia.cool
 domain:uug22.com
 domain:uug23.com
 domain:uug25.com
@@ -22726,6 +22736,7 @@ domain:willyporn.com
 domain:wimpmusic.com
 domain:windows
 domain:windows-int.net
+domain:windows-ppe.net
 domain:windows.com
 domain:windows.net
 domain:windows.nl
@@ -24318,6 +24329,7 @@ full:adeventtracker.spotify.com:@ads
 full:adfstat.yandex.ru:@ads
 full:admob-cn.com:@cn
 full:adobeereg.com
+full:ads-api.twitter.com:@ads
 full:ads-gate.wildberries.ru:@ads
 full:ads-img.mozilla.org:@ads
 full:ads-integration.rustore.ru:@ads
@@ -24518,7 +24530,6 @@ full:ctldl.windowsupdate.com:@cn
 full:dartsearch-cn.net:@cn
 full:databank.worldbank.org
 full:datarouter.apps.netherrealm.com
-full:dc.applicationinsights.azure.com:@telemetry
 full:dc.services.visualstudio.com:@telemetry
 full:dc1-cert.ksn.kaspersky-labs.com:@cn
 full:dc1-file.ksn.kaspersky-labs.com:@cn
@@ -24530,6 +24541,7 @@ full:dejavu.apple.com:@cn
 full:deribit.cdn.prismic.io
 full:deutschewelle.h-cdn.com
 full:developer.microsoft.com:@cn
+full:device-config.pcms.apple.com:@cn
 full:devimages-cdn.apple.com:@cn
 full:devstreaming-cdn.apple.com:@cn
 full:dg-meta.video.google.com:@cn
@@ -24724,7 +24736,6 @@ full:lexuat.download.prss.microsoft.com:@cn
 full:licdn.cn.cdn20.com
 full:link.theplatform.com
 full:live-patreon-marketing.pantheonsite.io
-full:live.applicationinsights.azure.com:@telemetry
 full:log.strm.yandex.ru:@ads,@telemetry
 full:loyalnost-adv.ozon.ru:@ads
 full:lv.queniujq.cn:@cn
@@ -24981,6 +24992,8 @@ full:stats.dev.telega.info:@ads,@telemetry
 full:stats.rustore.ru:@ads,@telemetry
 full:stats.telega.info:@ads,@telemetry
 full:stats.vk-portal.net:@ads,@telemetry
+full:stats.wordpress.com:@telemetry
+full:stats.wp.com:@telemetry
 full:status.alibabacloud.com:@cn
 full:stdtime.gov.hk
 full:stocks-sparkline-lb.apple.com.akadns.net:@cn
@@ -25236,5 +25249,6 @@ regexp:^epicgames-download\d-\d+\.file\.myqcloud\.com$:@cn
 regexp:^epicgames-download\d\.akamaized\.net$
 regexp:^ewcdn[0-9]+\.nowe\.com$
 regexp:^hses[1-7]?\.akamaized\.net$
+regexp:^productionresultssa\d+\.blob\.core\.windows\.net$
 regexp:^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.googlevideo\.com$:@cn
 regexp:^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.xn--ngstr-lra8j\.com$:@cn

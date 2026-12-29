@@ -14,6 +14,7 @@ domain:api-extractor.com
 domain:apihub-internal.cn:@cn
 domain:apisof.net
 domain:appcenter.ms
+domain:applicationinsights.azure.com:@telemetry
 domain:applicationinsights.io:@telemetry
 domain:applicationinsights.net:@telemetry
 domain:appserviceenvironment.cn:@cn
@@ -87,6 +88,7 @@ domain:azurecosmosdb.info
 domain:azurecosmosdb.net
 domain:azurecr-test.cn:@cn
 domain:azurecr.cn:@cn
+domain:azurecr.io
 domain:azuredatabricks.net
 domain:azuredevopslaunch.com
 domain:azuredigitaltwin.com
@@ -246,9 +248,9 @@ domain:ie11.com
 domain:ie8.co
 domain:ie9.com
 domain:imaginecup.pl
-domain:in.applicationinsights.azure.com:@telemetry
 domain:ingads.com
 domain:insiderdevtour.com
+domain:int-azure-api.net
 domain:internetexplorer.co
 domain:internetexplorer.com
 domain:intunewiki.com
@@ -600,6 +602,7 @@ domain:wbd.ms
 domain:what-fan.net
 domain:windows
 domain:windows-int.net
+domain:windows-ppe.net
 domain:windows.com
 domain:windows.net
 domain:windows.nl
@@ -652,7 +655,6 @@ full:collaborateppe.download.prss.microsoft.com:@cn
 full:copilot-telemetry-service.githubusercontent.com:@telemetry
 full:copilot-telemetry.githubusercontent.com:@telemetry
 full:ctldl.windowsupdate.com:@cn
-full:dc.applicationinsights.azure.com:@telemetry
 full:dc.services.visualstudio.com:@telemetry
 full:developer.microsoft.com:@cn
 full:download.microsoft.com:@cn
@@ -673,7 +675,6 @@ full:itacademy.download.prss.microsoft.com:@cn
 full:itacademyuat.download.prss.microsoft.com:@cn
 full:lex.download.prss.microsoft.com:@cn
 full:lexuat.download.prss.microsoft.com:@cn
-full:live.applicationinsights.azure.com:@telemetry
 full:mbs.download.prss.microsoft.com:@cn
 full:mpnbenefits.download.prss.microsoft.com:@cn
 full:mpnbenefitsrtl.download.prss.microsoft.com:@cn
@@ -711,3 +712,4 @@ full:vscode.download.prss.microsoft.com:@cn
 full:vsmarketplacebadge.apphb.com
 full:vz.download.prss.microsoft.com:@cn
 full:windbg.download.prss.microsoft.com:@cn
+regexp:^productionresultssa\d+\.blob\.core\.windows\.net$
