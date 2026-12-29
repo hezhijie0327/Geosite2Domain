@@ -5961,6 +5961,7 @@ domain:reg.cloud
 domain:reg.com
 domain:reg.ru
 domain:registeridm.com
+domain:regprivate.ru
 domain:relap.mail.ru:@ads
 domain:relateiq.com
 domain:renderingtoolkit.org

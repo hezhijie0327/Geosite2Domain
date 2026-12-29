@@ -53,6 +53,7 @@ domain:jinrieluosi.cn
 domain:kanzlerdaddy.ru
 domain:khangar.net
 domain:ktech.team
+domain:mediametrics.ru
 domain:noticias-rt.com
 domain:notimundo.press
 domain:oknovrossiu.ru

@@ -1,5 +1,7 @@
 domain:dtf.ru
 domain:joyreactor.cc
+domain:li.ru
+domain:liveinternet.ru
 domain:opennet.dev
 domain:opennet.ru
 domain:pikabu.ru

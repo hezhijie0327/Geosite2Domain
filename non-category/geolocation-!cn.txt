@@ -18136,6 +18136,7 @@ domain:regex101.com
 domain:regiongold.com
 domain:registerhulu.com
 domain:registeridm.com
+domain:regprivate.ru
 domain:reiporno.com
 domain:relap.mail.ru:@ads
 domain:relateiq.com
