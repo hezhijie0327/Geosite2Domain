@@ -1,3 +1,2 @@
 domain:yadro.com
-domain:yadro.ru:@telemetry
 domain:yadrocom.ru

@@ -10,6 +10,7 @@ domain:ccs.umeng.com:@ads
 domain:cnlogs.umeng.com:@ads,@telemetry
 domain:cnlogs.umengcloud.com:@ads,@telemetry
 domain:cnzz.com
+domain:effirst.com
 domain:log.umtrack.com:@ads
 domain:mobmore.com
 domain:new-aaid.umeng.com.gds.alibabadns.com:@ads

@@ -2,6 +2,7 @@ domain:battle.net
 domain:blizzard.com
 domain:blizzardgearstore.com
 domain:blz-contentstack.com
+domain:blzstatic.com
 domain:diablo.com
 domain:diablo3.com
 domain:diablo4.com

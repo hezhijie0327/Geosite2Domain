@@ -415,6 +415,7 @@ domain:poshtestgallery.com
 domain:postgresql.org
 domain:postman.com
 domain:prd-lender.cdp.internal.unity3d.com:@ads
+domain:protobuf.dev
 domain:pub.dev
 domain:putty.org
 domain:pwabuilder.com

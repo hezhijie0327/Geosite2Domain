@@ -860,6 +860,7 @@ domain:ads.yandex.ru:@ads
 domain:ads.yandex:@ads
 domain:ads.youtube.com:@ads
 domain:adsadvisor.io:@ads
+domain:adsbygoogle.com:@ads
 domain:adsense.com:@ads
 domain:adsensecustomsearchads.com:@ads
 domain:adsenseformobileapps.com:@ads
@@ -3808,6 +3809,7 @@ domain:blurams.app
 domain:blurams.com
 domain:blylq.buzz
 domain:blz-contentstack.com
+domain:blzstatic.com
 domain:bm-bank.ru
 domain:bmi.ir
 domain:bmia.org
@@ -9786,6 +9788,7 @@ domain:googleearth.com
 domain:googlefiber.com
 domain:googlefiber.net
 domain:googlefinland.com
+domain:googlegroups.com
 domain:googlemail.com
 domain:googlemaps.com
 domain:googleoptimize-cn.com:@ads
@@ -15864,6 +15867,7 @@ domain:nudekenya.com
 domain:nudelive.com
 domain:nudematurewomenpics.com
 domain:nudemilfporn.com
+domain:nudeov.com
 domain:nudes7.com
 domain:nudespree.com
 domain:nudeteen.org
@@ -17648,6 +17652,7 @@ domain:prostores.com
 domain:prostores.com.cn:@cn
 domain:prostudiobeatscybersale.com
 domain:prothots.com
+domain:protobuf.dev
 domain:proton.me
 domain:protondb.com
 domain:protonmail.ch
@@ -18729,6 +18734,7 @@ domain:screens-lab.jp
 domain:screenwisetrends.com
 domain:screenwisetrendspanel.com
 domain:screw-my-wife.com
+domain:scriptcat.org
 domain:scripts-for-ucoz.ru
 domain:scrolller.com
 domain:sculpoly.com
@@ -22074,6 +22080,7 @@ domain:vmwsalesrewards.com
 domain:vmwservices.com
 domain:vmwxw.com
 domain:vnanchoi.ca
+domain:vneshtbank.ru
 domain:vnware.net
 domain:voa.gov
 domain:voaafaanoromoo.com
@@ -22836,6 +22843,7 @@ domain:wordpress.com
 domain:wordpress.net
 domain:wordpress.org
 domain:wordpress.tv
+domain:workbuddy.ai
 domain:workers.dev
 domain:workplace.com
 domain:workplaceusecases.com

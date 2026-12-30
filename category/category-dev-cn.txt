@@ -87,6 +87,7 @@ domain:oend.net
 domain:openkylin.top
 domain:openmidas.com
 domain:openvela.com
+domain:oschina.cn
 domain:oschina.net
 domain:owsgo.com
 domain:pgyer.com

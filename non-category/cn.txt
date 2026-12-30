@@ -2232,6 +2232,7 @@ domain:eebbk.net
 domain:eefcdn.com
 domain:eefocus.com
 domain:eeyy.com
+domain:effirst.com
 domain:eflycloud.com
 domain:egsea.com
 domain:ehaier.com
@@ -4376,6 +4377,7 @@ domain:nffund.com
 domain:nfpeople.com
 domain:ngabbs.com
 domain:ngacn.cc
+domain:ngarihealth.com
 domain:nia-teams.com
 domain:nic.xin
 domain:nicaifu.com

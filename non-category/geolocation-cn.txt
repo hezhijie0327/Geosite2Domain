@@ -1511,6 +1511,7 @@ domain:cardbaobao.com
 domain:carnoc.com
 domain:cas.cn
 domain:casarte.com
+domain:cass.cn
 domain:cb.baidu.com:@ads
 domain:cbern.com.cn
 domain:cbinews.com
@@ -2839,6 +2840,7 @@ domain:eefcdn.com
 domain:eefocus.com
 domain:eeo.com.cn
 domain:eeyy.com
+domain:effirst.com
 domain:eflycloud.com
 domain:efunds.com.cn
 domain:egsea.com
@@ -5508,6 +5510,7 @@ domain:nfpeople.com
 domain:nga.cn
 domain:ngabbs.com
 domain:ngacn.cc
+domain:ngarihealth.com
 domain:nia-teams.com
 domain:nic.xin
 domain:nicaifu.com
@@ -5663,6 +5666,7 @@ domain:originalimg.com
 domain:originalstatic.com
 domain:originalvod.com
 domain:osbdf.com
+domain:oschina.cn
 domain:oschina.net
 domain:oshwhub.com
 domain:oss-cn-beijing.aliyuncs.com

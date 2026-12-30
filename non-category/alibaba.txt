@@ -206,6 +206,7 @@ domain:dratio.com
 domain:dualstack-logs.amap.com:@ads,@telemetry
 domain:duanqu.com
 domain:e.stat.ykimg.com:@ads,@telemetry
+domain:effirst.com
 domain:ele.me
 domain:ele.to
 domain:eleme.cn

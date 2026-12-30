@@ -1219,6 +1219,7 @@ domain:visasoutheasteurope.com
 domain:visb.org
 domain:vlb100.ru
 domain:vlbb.ru
+domain:vneshtbank.ru
 domain:vtb-direct.com
 domain:vtb-grants.fut.ru
 domain:vtb.com

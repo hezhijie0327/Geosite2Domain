@@ -210,6 +210,7 @@ domain:ads.yandex.ru:@ads
 domain:ads.yandex:@ads
 domain:ads.youtube.com:@ads
 domain:adsadvisor.io:@ads
+domain:adsbygoogle.com:@ads
 domain:adsense.com:@ads
 domain:adsensecustomsearchads.com:@ads
 domain:adsenseformobileapps.com:@ads
@@ -3585,6 +3586,7 @@ domain:googleearth.com
 domain:googlefiber.com
 domain:googlefiber.net
 domain:googlefinland.com
+domain:googlegroups.com
 domain:googlemail.com
 domain:googlemaps.com
 domain:googleoptimize-cn.com:@ads
