@@ -1,7 +1,9 @@
+domain:aibank.com
 domain:cfc108.com
 domain:chinaamc.com
 domain:citic
 domain:citic-prudential.com.cn
+domain:citicaibank.cn
 domain:citicbank.com
 domain:citiccapital.com
 domain:citiciam.com

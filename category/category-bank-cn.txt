@@ -6,6 +6,8 @@ domain:95516.net
 domain:95588.com
 domain:95588.com.cn
 domain:abchina.com
+domain:abchina.com.cn
+domain:aibank.com
 domain:bank-of-china.com
 domain:bankcomm.cn
 domain:bankcomm.com
@@ -63,6 +65,7 @@ domain:cignacmbamc.com
 domain:citibank.com.cn
 domain:citic
 domain:citic-prudential.com.cn
+domain:citicaibank.cn
 domain:citicbank.com
 domain:citiccapital.com
 domain:citiciam.com
@@ -84,6 +87,7 @@ domain:cmf.biz
 domain:cmf.ltd
 domain:cmfchina.com
 domain:cmfunds.cn
+domain:crbank.com.cn
 domain:csc108.com
 domain:csxbank.com
 domain:cup.com.cn
@@ -91,6 +95,7 @@ domain:cup62.cn
 domain:dccnet.com.cn
 domain:ecitic.com
 domain:fbank.com
+domain:hsbank.com.cn
 domain:hsbc.com.cn
 domain:hsbcinsurance.com.cn
 domain:hsbcqh.com.cn
@@ -107,10 +112,12 @@ domain:icbcstandardbank.com
 domain:icbcstandardresources.com
 domain:icbcstandardsecurities.com
 domain:joying.com
+domain:jsbchina.cn
 domain:kcbebank.com
 domain:kshbank.cn
 domain:ms-bank.cn
 domain:mybank.cn
+domain:nbcb.com.cn
 domain:newupbank.com
 domain:njcb.com.cn
 domain:onebank.com.cn
@@ -118,6 +125,7 @@ domain:psbc.com
 domain:shrbank.com
 domain:spdb.com.cn
 domain:suningbank.com
+domain:suzhoubank.com
 domain:tctpwebankcdn.net
 domain:test-cignacmb.com
 domain:unionpay.com

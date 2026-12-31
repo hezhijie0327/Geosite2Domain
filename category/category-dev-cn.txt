@@ -83,8 +83,12 @@ domain:mindspore.cn
 domain:moark.com
 domain:mysxl.cn
 domain:nnthink.com
+domain:oafimg.cn
 domain:oend.net
+domain:openatom.cn
+domain:openeuler.org
 domain:openkylin.top
+domain:openloongarch.cn
 domain:openmidas.com
 domain:openvela.com
 domain:oschina.cn

@@ -379,6 +379,7 @@ domain:vivoglobal.com:@!cn
 domain:webnovel.com:@!cn
 domain:wetv.vip:@!cn
 domain:wetvinfo.com:@!cn
+domain:xiaomiauto.com:@!cn
 domain:youku.tv:@!cn
 domain:youkuplay.com:@!cn
 full:bytedance.map.fastly.net:@!cn

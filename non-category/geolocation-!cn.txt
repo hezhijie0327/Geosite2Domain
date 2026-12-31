@@ -21032,6 +21032,7 @@ domain:tsumino.com
 domain:tsundora.com
 domain:tsuradou.noonvob.com
 domain:tsyum.com
+domain:tt.ru
 domain:ttcdn-us.com:@!cn
 domain:ttlivecdn.com:@!cn
 domain:ttoverseaus.net:@!cn

@@ -1053,6 +1053,7 @@ domain:travelexch.com
 domain:travelexmoneycard.com
 domain:tsbnk.ru
 domain:tsukubabank.co.jp
+domain:tt.ru
 domain:tuncommercialbank.com
 domain:uab.com.mm
 domain:ubrr.ru

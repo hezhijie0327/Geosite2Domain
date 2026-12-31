@@ -27,6 +27,7 @@ domain:fanfou.com
 domain:gracg.com
 domain:hammi.cn
 domain:hoopchina.com.cn
+domain:hstong.com
 domain:hupu.com
 domain:hupucdn.com
 domain:immomo.com

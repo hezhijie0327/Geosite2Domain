@@ -48,9 +48,15 @@ domain:bowangcaijing.cn
 domain:btime.com
 domain:caijing.com.cn
 domain:cailianpress.com
+domain:caiwennews.com
 domain:caixin.com
 domain:cankaoxiaoxi.com
+domain:cb.com.cn
 domain:cbinews.com
+domain:cbjai.com.cn
+domain:cbndata.com
+domain:cbnet.com.cn
+domain:cbnweek.com
 domain:ccidcom.com
 domain:ccn.com.cn
 domain:ccreports.com.cn
@@ -99,10 +105,13 @@ domain:ckxx.net
 domain:cls.cn
 domain:cmgadx.com
 domain:cneo.com.cn
+domain:cnfin.com
 domain:cnfol.com
 domain:cnfolimg.com
 domain:cnfood.cn
 domain:cnhubei.com
+domain:cnii.com.cn
+domain:cnledw.com
 domain:cnmo.com
 domain:cnms.net.cn
 domain:cnpharm.com
@@ -146,6 +155,8 @@ domain:dianzhenkeji.com
 domain:dili360.com
 domain:dingxinwen.cn
 domain:donews.com
+domain:dramx.com
+domain:dtcj.com
 domain:dutenews.com
 domain:dzh.com.cn
 domain:dzng.com
@@ -244,6 +255,7 @@ domain:ithome.com
 domain:jcrb.com
 domain:jfdaily.com
 domain:jfdaily.com.cn
+domain:jhnews.com.cn
 domain:jianyuweb.com
 domain:jiemian.com
 domain:jiemian.com.cn
@@ -251,6 +263,7 @@ domain:jin10.com
 domain:jinantimes.com.cn
 domain:jingjiribao.cn
 domain:jingpt.com
+domain:jinhua.com.cn
 domain:jiqizhixin.com
 domain:jjrbs.cn
 domain:jrj.com.cn
@@ -284,8 +297,10 @@ domain:liangtv.cn
 domain:lifeweek.com.cn
 domain:livechina.cn
 domain:livechina.com
+domain:lmtw.com
 domain:m.aty.sohu.com:@ads
 domain:mcndata.cn
+domain:mengya.com
 domain:miercn.com
 domain:minapp.com
 domain:mnw.cn
@@ -300,7 +315,10 @@ domain:news.cn
 domain:newscdn.cn
 domain:newsimg.cn
 domain:newssc.org
+domain:nfncb.cn
+domain:nfnews.com
 domain:nfpeople.com
+domain:nfzmy.com
 domain:oeeee.com
 domain:ofweek.com
 domain:olympicchannelchina.cn
@@ -339,6 +357,7 @@ domain:qzwb.com
 domain:radio.cn
 domain:rednet.cn
 domain:reke.at.sohu.com:@ads
+domain:rmlt.com.cn
 domain:ruanmei.com
 domain:saayaa.com
 domain:scdaily.cn
@@ -373,6 +392,7 @@ domain:statickksmg.com
 domain:stcn.com
 domain:stdaily.com
 domain:stockstar.com
+domain:sumg.com.cn
 domain:sxtvs.com
 domain:szhk.com
 domain:sznews.com
@@ -399,6 +419,7 @@ domain:toodaylab.com
 domain:topnews.cn
 domain:track.sohu.com:@ads
 domain:traveldaily.cn
+domain:trendforce.cn
 domain:tvcc.cn
 domain:tvcc.com.cn
 domain:upsort.com
@@ -408,7 +429,9 @@ domain:voc.com.cn
 domain:wallstcn.com
 domain:wallstreetcn.com
 domain:weiphone.net
+domain:weiyangx.com
 domain:wfdata.club
+domain:whb.cn
 domain:win7china.com
 domain:win8china.com
 domain:workercn.cn
@@ -434,6 +457,7 @@ domain:xxcb.cn
 domain:yangshipin.cn
 domain:yangtse.com
 domain:ycwb.com
+domain:yemacaijing.com
 domain:yesky.com
 domain:yeyou.com
 domain:yeyoucdn.com

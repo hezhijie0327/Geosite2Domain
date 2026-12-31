@@ -383,6 +383,7 @@ domain:humblebundle.com
 domain:hutpromos.com
 domain:hycdn.cn
 domain:hycdn.com
+domain:hyhudong.com
 domain:hypergryph.cn
 domain:hypergryph.com
 domain:hypergryph.com.cn
@@ -489,6 +490,7 @@ domain:mail4399.com
 domain:maimai.wahlap.com
 domain:maindown4399.com
 domain:makearmanotwar.com
+domain:manjuu.com
 domain:marioandluigidreamteam.com
 domain:mariobroswii.com
 domain:mariokart.cn:@cn
