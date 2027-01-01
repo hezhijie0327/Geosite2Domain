@@ -29,6 +29,7 @@ domain:akibank.ru
 domain:akita-bank.co.jp
 domain:albank.ru
 domain:alefbank.com
+domain:alfa.fp.f6.security
 domain:alfa.me
 domain:alfabank.ru
 domain:alfabank.sale
@@ -1224,6 +1225,7 @@ domain:vneshtbank.ru
 domain:vtb-direct.com
 domain:vtb-grants.fut.ru
 domain:vtb.com
+domain:vtb.fp.f6.security
 domain:vtb.ru
 domain:vtbbo.ru
 domain:vtbglobalperspectives.com
